@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dataqc — QC for LeRobot datasets</title>
+<meta name="description" content="Physical and semantic quality control for LeRobot robot-learning datasets, with an injection benchmark for recall and human audits for precision.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --bg: #fbfbfa;
+  --surface: #ffffff;
+  --surface-2: #f3f3f1;
+  --border: #e4e4e0;
+  --text: #191919;
+  --text-2: #5f5f5b;
+  --text-3: #8a8a85;
+  --accent: #1b64be;
+  --mark: #257de0;
+  --mark-soft: #cce3fd;
+  --miss: #b14a1f;
+  --code-bg: #f3f3f1;
+  --h0: #eef5fe; --h1: #b6d5f8; --h2: #6aabf1; --h3: #2370cd; --h4: #0e3d7e;
+  --h-ink-lo: #191919; --h-ink-hi: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --bg: #141414;
+    --surface: #191919;
+    --surface-2: #222222;
+    --border: #2f2f2d;
+    --text: #efefef;
+    --text-2: #a8a8a3;
+    --text-3: #7c7c78;
+    --accent: #6aabf1;
+    --mark: #338ced;
+    --mark-soft: #1b3557;
+    --miss: #eb8a5e;
+    --code-bg: #222222;
+    --h0: #1e2633; --h1: #1b3a63; --h2: #1f5aa3; --h3: #4a95ea; --h4: #9dc8f7;
+    --h-ink-lo: #efefef; --h-ink-hi: #191919;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #141414; --surface: #191919; --surface-2: #222222; --border: #2f2f2d;
+  --text: #efefef; --text-2: #a8a8a3; --text-3: #7c7c78;
+  --accent: #6aabf1; --mark: #338ced; --mark-soft: #1b3557; --miss: #eb8a5e; --code-bg: #222222;
+  --h0: #1e2633; --h1: #1b3a63; --h2: #1f5aa3; --h3: #4a95ea; --h4: #9dc8f7;
+  --h-ink-lo: #efefef; --h-ink-hi: #191919;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code, pre, .mono { font-family: "JetBrains Mono", ui-monospace, Menlo, monospace; font-size: 0.86em; }
+code { background: var(--code-bg); padding: 0.1em 0.35em; border-radius: 4px; }
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 16px; }
+header.top { border-bottom: 1px solid var(--border); background: var(--surface); }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; gap: 16px; }
+.brand { font-weight: 700; font-size: 17px; color: var(--text); letter-spacing: -0.01em; }
+nav.links { display: flex; gap: 18px; font-size: 14px; flex-wrap: wrap; }
+nav.links a { color: var(--text-2); }
+nav.links a:hover { color: var(--text); text-decoration: none; }
+@media (max-width: 640px) { nav.links .opt { display: none; } }
+
+.hero { padding: 64px 0 40px; }
+.hero h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 0 0 16px; letter-spacing: -0.02em; font-weight: 700; max-width: 760px; }
+.hero p.lede { font-size: 18px; color: var(--text-2); max-width: 720px; margin: 0 0 24px; }
+.btns { display: flex; gap: 10px; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 8px; font-weight: 500; font-size: 15px; border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+.btn.primary { background: var(--text); color: var(--bg); border-color: var(--text); }
+.btn:hover { text-decoration: none; filter: brightness(0.96); }
+
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 40px 0 8px; }
+@media (max-width: 760px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+.stat { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+.stat .v { font-size: 28px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.stat .k { font-size: 13px; color: var(--text-2); margin-top: 4px; line-height: 1.4; }
+
+section { padding: 48px 0; border-top: 1px solid var(--border); }
+section h2 { font-size: 26px; margin: 0 0 8px; letter-spacing: -0.015em; }
+section .sub { color: var(--text-2); margin: 0 0 24px; max-width: 760px; }
+h3 { font-size: 18px; margin: 32px 0 8px; }
+p { max-width: 760px; }
+
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 20px; }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+th { font-weight: 600; color: var(--text-2); font-size: 13px; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr:last-child td { border-bottom: none; }
+
+.flow { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+@media (max-width: 760px) { .flow { grid-template-columns: 1fr; } }
+.flow .step { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+.flow .step .n { font-size: 12px; font-weight: 600; color: var(--accent); letter-spacing: 0.04em; text-transform: uppercase; }
+.flow .step h4 { margin: 4px 0 6px; font-size: 16px; }
+.flow .step p { margin: 0; color: var(--text-2); font-size: 14px; }
+
+/* precision chart */
+.chart-title { font-weight: 600; margin: 0 0 2px; }
+.chart-sub { color: var(--text-2); font-size: 13px; margin: 0 0 12px; }
+.prec { position: relative; }
+.prec svg { display: block; max-width: 100%; height: auto; overflow: visible; }
+.prec .lbl { fill: var(--text); font-size: 13px; font-family: Inter, sans-serif; }
+.prec .lbl2 { fill: var(--text-3); font-size: 12px; font-family: Inter, sans-serif; }
+.prec .val { fill: var(--text); font-size: 13px; font-weight: 600; font-family: Inter, sans-serif; }
+.prec .axis { fill: var(--text-3); font-size: 11px; font-family: Inter, sans-serif; }
+.prec .grid { stroke: var(--border); stroke-width: 1; }
+.prec .ci { stroke: var(--mark); stroke-width: 2; stroke-linecap: round; }
+.prec .dot { fill: var(--mark); stroke: var(--surface); stroke-width: 2; }
+.prec .hit { fill: transparent; cursor: default; }
+.prec .hit:hover { fill: var(--surface-2); }
+.tip { position: absolute; pointer-events: none; background: var(--text); color: var(--bg); font-size: 12px; line-height: 1.45; padding: 7px 10px; border-radius: 6px; white-space: nowrap; opacity: 0; transition: opacity .08s; z-index: 5; }
+.tip.on { opacity: 1; }
+
+/* recall heatmap */
+.heat td.c { text-align: center; font-variant-numeric: tabular-nums; font-weight: 500; border: 2px solid var(--surface); border-radius: 6px; padding: 8px 6px; min-width: 76px; }
+.heat td.c .s { display: block; font-size: 11px; font-weight: 400; opacity: 0.78; }
+.heat td.c.below { outline: 1px dashed var(--text-3); outline-offset: -4px; }
+.heat th, .heat td { border-bottom: none; }
+.heat td.name { white-space: nowrap; padding-right: 16px; }
+.heat td.name .op { color: var(--text-3); font-size: 12px; display: block; }
+@media (max-width: 560px) { .card { padding: 14px 10px; } .heat td.c { min-width: 0; padding: 6px 2px; font-size: 13px; } .heat td.c .s { font-size: 10px; } .heat td.name { white-space: normal; padding: 6px 6px 6px 4px; font-size: 13px; } .heat th { padding: 6px 4px; } }
+.legend { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--text-2); margin-top: 12px; flex-wrap: wrap; }
+.legend .ramp { display: inline-flex; border-radius: 4px; overflow: hidden; }
+.legend .ramp span { width: 26px; height: 12px; }
+.legend .dash { width: 22px; height: 14px; border: 1px dashed var(--text-3); border-radius: 3px; display: inline-block; }
+
+.note { border-left: 3px solid var(--border); padding: 4px 0 4px 14px; color: var(--text-2); font-size: 14px; margin: 16px 0; max-width: 760px; }
+.note.miss { border-left-color: var(--miss); }
+
+.media { display: grid; grid-template-columns: 3fr 2fr; gap: 16px; align-items: start; }
+@media (max-width: 760px) { .media { grid-template-columns: 1fr; } }
+figure { margin: 0; }
+figure img, figure video { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid var(--border); background: #000; }
+figcaption { font-size: 13px; color: var(--text-2); margin-top: 8px; line-height: 1.5; }
+
+.issues { display: grid; gap: 12px; }
+.issue { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; }
+.issue .ds { font-family: "JetBrains Mono", monospace; font-size: 13px; color: var(--accent); }
+.issue p { margin: 6px 0 0; font-size: 15px; }
+
+pre { background: var(--code-bg); border: 1px solid var(--border); border-radius: 10px; padding: 16px; overflow-x: auto; line-height: 1.55; margin: 0; }
+pre code { background: none; padding: 0; font-size: 13px; }
+pre .c { color: var(--text-3); }
+
+ul.tight { padding-left: 20px; max-width: 760px; }
+ul.tight li { margin: 6px 0; }
+footer { border-top: 1px solid var(--border); padding: 28px 0 48px; color: var(--text-3); font-size: 13px; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">dataqc</a>
+    <nav class="links">
+      <a class="opt" href="#operators">Operators</a>
+      <a href="#results">Results</a>
+      <a class="opt" href="#annotation">Annotation</a>
+      <a href="#quickstart">Quick start</a>
+      <a href="https://github.com/chewing-void/dataqc">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<div class="hero">
+  <h1>Quality control for robot-learning datasets, with measured recall and precision</h1>
+  <p class="lede">dataqc checks <a href="https://github.com/huggingface/lerobot">LeRobot</a> datasets (v2.1 and v3.0) for physical and semantic defects such as idle segments, action spikes, action–state mismatch, camera–state offsets and blurred or frozen video. Each operator's recall is measured on synthetic corruptions with known ground truth, and its precision is measured by human audit of real alerts.</p>
+  <div class="btns">
+    <a class="btn primary" href="https://github.com/chewing-void/dataqc">View on GitHub</a>
+    <a class="btn" href="#quickstart">Quick start</a>
+    <a class="btn" href="https://github.com/chewing-void/dataqc/blob/main/docs/DEVLOG.md">Development log</a>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="v">3,247</div><div class="k">episodes scanned across 3 public datasets (436k frames)</div></div>
+    <div class="stat"><div class="v">0.81</div><div class="k">alert-weighted precision on a held-out dataset, thresholds frozen</div></div>
+    <div class="stat"><div class="v">9 / 11</div><div class="k">corruption types with recall ≥ 0.97 at the two stronger strengths (held-out)</div></div>
+    <div class="stat"><div class="v">3</div><div class="k">real defects found in public LeRobot datasets</div></div>
+  </div>
+</div>
+
+<section id="how">
+  <h2>How it is evaluated</h2>
+  <p class="sub">A QC tool that only reports flags cannot tell you how many flags are wrong or how many defects it misses. dataqc measures both, and keeps a held-out dataset out of development.</p>
+  <div class="flow">
+    <div class="step"><div class="n">1 · Scan</div><h4>8 operators</h4><p>Thresholds are relative to statistics fitted on the dataset itself (step size, action residuals, per-camera sharpness, nearest-neighbour distances), so they carry over across robots, units and control rates.</p></div>
+    <div class="step"><div class="n">2 · Recall</div><h4>Injection benchmark</h4><p>11 corruption types × 3 strengths, each applied to 40 episodes the target operator did not flag. Wilson 95% intervals, plus cross-talk: how often <em>other</em> operators newly fire.</p></div>
+    <div class="step"><div class="n">3 · Precision</div><h4>Human audit</h4><p>Sampled real alerts are rendered as evidence sheets and side-by-side camera clips, then labelled in a local web page. The rule: judge only whether the operator's factual claim holds.</p></div>
+  </div>
+  <p class="note">Developed on <code>lerobot/droid_100</code> and <code>lerobot/berkeley_cable_routing</code>. Thresholds and source hashes were then frozen (<a href="https://github.com/chewing-void/dataqc/blob/main/results/frozen_v2.json"><code>frozen_v2.json</code></a>) before <code>lerobot/utaustin_mutex</code> (1,500 episodes) was downloaded. After freezing, only two crash fixes were made and no threshold changed.</p>
+</section>
+
+<section id="operators">
+  <h2>Operators</h2>
+  <p class="sub">Structural checks (schema, indices, statistics recomputation) are already covered by existing tools; run one of them first. dataqc does not repeat them.</p>
+  <div class="card table-scroll" style="padding:4px 8px">
+    <table>
+      <thead><tr><th>Operator</th><th>What it flags</th></tr></thead>
+      <tbody>
+        <tr><td><code>timing</code></td><td>Dropped frames, timestamp jitter, non-monotonic time, frame-index gaps</td></tr>
+        <tr><td><code>static</code></td><td>Idle robot for ≥ 1 s at the start or end, or ≥ 2 s in the middle</td></tr>
+        <tr><td><code>spike</code></td><td>Isolated single-frame impulses in the action stream (teleop engage/release edges excluded)</td></tr>
+        <tr><td><code>gripper</code></td><td>Gripper command toggling ≥ 3 times within 1 s</td></tr>
+        <tr><td><code>consistency</code></td><td>Action vs. state-change mismatch or time shift (ridge model with a lag search)</td></tr>
+        <tr><td><code>sync</code></td><td>Camera vs. robot-state time offset; camera/data frame-count mismatch</td></tr>
+        <tr><td><code>image</code></td><td>Blur (contrast-normalised), exposure, camera freeze while the robot moves</td></tr>
+        <tr><td><code>duplicate</code></td><td>Near-duplicate episodes, with a threshold adapted to the dataset's self-similarity</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="results">
+  <h2>Held-out results</h2>
+  <p class="sub">All numbers below come from <code>lerobot/utaustin_mutex</code>, which was not used during development. Raw files are in <a href="https://github.com/chewing-void/dataqc/tree/main/results"><code>results/</code></a>.</p>
+
+  <div class="card">
+    <p class="chart-title">Precision by operator</p>
+    <p class="chart-sub">Human audit of 61 alerts, sampling fixed in advance. Dot = precision, bar = Wilson 95% interval.</p>
+    <div class="prec" id="prec"></div>
+    <div class="table-scroll" style="margin-top:16px">
+      <table>
+        <thead><tr><th>Operator</th><th class="num">Alerts</th><th class="num">True / false / unsure</th><th class="num">Precision [95% CI]</th></tr></thead>
+        <tbody>
+          <tr><td>image</td><td class="num">284</td><td class="num">17 / 3 / 0</td><td class="num"><b>0.85</b> [0.64, 0.95]</td></tr>
+          <tr><td>static</td><td class="num">10</td><td class="num">10 / 0 / 0</td><td class="num"><b>1.00</b> [0.72, 1.00]</td></tr>
+          <tr><td>spike</td><td class="num">14</td><td class="num">4 / 10 / 0</td><td class="num">0.29 [0.12, 0.55]</td></tr>
+          <tr><td>gripper</td><td class="num">8</td><td class="num">1 / 7 / 0</td><td class="num">0.13 [0.02, 0.47]</td></tr>
+          <tr><td>sync</td><td class="num">6</td><td class="num">1 / 1 / 4</td><td class="num">too few labels</td></tr>
+          <tr><td>consistency</td><td class="num">3</td><td class="num">0 / 0 / 3</td><td class="num">not verifiable by eye</td></tr>
+          <tr><td><b>alert-weighted</b></td><td class="num">325</td><td class="num"></td><td class="num"><b>0.81</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <p class="note">The weighted figure weights each operator's precision by its alert count, so it is dominated by <code>image</code> (284 of 325 alerts, all on the wrist camera). <code>spike</code> and <code>gripper</code> did not transfer well. All 7 false gripper alerts were deliberate re-grasps (close–open–close within 1 s with real gripper motion), which the operator cannot tell apart from chatter; many false spike alerts were small single-frame command jitters with no visible effect. On the development set the first version had a precision of 0.45; the false-alarm mechanisms found there (teleop release edges, Euler-angle gimbal lock, short-episode noise, lags at the search boundary) were fixed before freezing.</p>
+
+  <h3>Recall on injected corruptions</h3>
+  <p class="sub" style="margin-bottom:16px">40 episodes per cell. Cell = recall, small text = corruption strength; hover a cell for its 95% interval. Dashed cells are strengths deliberately set below the operator's threshold, where a miss is expected.</p>
+  <div class="card table-scroll">
+    <table class="heat" id="heat"></table>
+    <div class="legend">
+      <span>recall 0</span><span class="ramp"><span style="background:var(--h0)"></span><span style="background:var(--h1)"></span><span style="background:var(--h2)"></span><span style="background:var(--h3)"></span><span style="background:var(--h4)"></span></span><span>1</span>
+      <span style="margin-left:12px" class="dash"></span><span>below threshold by design</span>
+    </div>
+  </div>
+  <p class="note miss"><b>Did not transfer:</b> video offset (2 / 4 frames: recall 0.03 / 0.15) and action–state shift (2 / 4 frames: 0.07 / 0.68). Actions in this dataset are very smooth and the action→state fit is almost flat across lags 0–6 (R² 0.61–0.67), so a time shift of a few frames is not identifiable from the data.</p>
+</section>
+
+<section id="audit">
+  <h2>What an audit item looks like</h2>
+  <p class="sub">For every sampled alert, <code>dataqc audit</code> writes an evidence sheet and an MP4 of all cameras side by side, with the flagged frames boxed in red. A single still image cannot show motion, so the clip is what labellers judge from.</p>
+  <div class="media">
+    <figure>
+      <img src="assets/evidence_image_ep46.jpg" alt="Evidence sheet for an image alert: eight wrist-camera frames, four of them boxed in red as flagged, above curves of sharpness, brightness and frame difference over the episode." loading="lazy" width="1920" height="1700">
+      <figcaption>Evidence sheet, <code>utaustin_mutex</code> episode 46, <code>image</code> operator. The wrist camera goes dark and loses sharpness as the gripper approaches the fryer handle. Labelled a true positive.</figcaption>
+    </figure>
+    <div style="display:grid; gap:16px">
+      <figure>
+        <video src="assets/clip_image_ep46.mp4" muted loop playsinline autoplay controls preload="metadata" width="480" height="268"></video>
+        <figcaption>The clip for the same alert.</figcaption>
+      </figure>
+      <figure>
+        <video src="assets/clip_static_ep152.mp4" muted loop playsinline autoplay controls preload="metadata" width="480" height="268"></video>
+        <figcaption>A <code>static</code> alert (episode 152): the robot is idle in the flagged span. All 10 held-out static alerts were confirmed.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="issues">
+  <h2>Real issues found in public datasets</h2>
+  <p class="sub">Problems in the datasets themselves, found while building and running the tool.</p>
+  <div class="issues">
+    <div class="issue"><div class="ds">lerobot/utaustin_mutex</div><p>For episodes 681 and 1376, the third-person camera's <code>file_index</code> / <code>from_timestamp</code> point past the end of the previous video file. The frames are actually at the start of the next file (213 frames = 10.65 s and 343 frames = 17.15 s, exactly where the following episodes begin).</p></div>
+    <div class="issue"><div class="ds">lerobot/berkeley_cable_routing</div><p>The repository still contains 1,000 v2.1 per-episode parquet files next to the v3 <code>file-000.parquet</code>. Globbing <code>data/**/*.parquet</code> reads the first 1,000 episodes twice. dataqc reads only files that match the <code>data_path</code> template in <code>info.json</code> and reports the rest. Every episode also ends with a repeated state.</p></div>
+    <div class="issue"><div class="ds">lerobot/droid_100</div><p>End-effector orientation is stored as Euler angles; near gimbal lock, roll and yaw swing in opposite directions and look like large actions. Converting to integrated rotation vectors raises the action→state fit from R² 0.62 to 0.81.</p></div>
+  </div>
+</section>
+
+<section id="annotation">
+  <h2>Auto-annotation</h2>
+  <p class="sub">Rule-based labels from the same signals: gripper grasp/release events from the command, each checked against the gripper state; sub-task segments (reach → hold → move → … → retreat); idle segments; and a completion frame.</p>
+  <div class="stats" style="margin-top:0">
+    <div class="stat"><div class="v">95.3%</div><div class="k">gripper commands executed within 1 s, <code>droid_100</code> (317 events)</div></div>
+    <div class="stat"><div class="v">95.9%</div><div class="k">gripper commands executed within 1 s, <code>utaustin_mutex</code> (3,994 events)</div></div>
+    <div class="stat"><div class="v">98.9%</div><div class="k">of <code>utaustin_mutex</code> episodes match the most common grasp count of their task (50 tasks)</div></div>
+    <div class="stat"><div class="v">0.07 s</div><div class="k">median command-to-motion lag on <code>droid_100</code> (0.45 s on <code>utaustin_mutex</code>)</div></div>
+  </div>
+  <p class="note">QC scores do <b>not</b> predict task success on <code>droid_100</code> (AUC 0.44, 95% CI [0.33, 0.55], 19 failures): data quality and task success are different things. The evaluation protocol was written down before the numbers were computed; see <a href="https://github.com/chewing-void/dataqc/blob/main/results/annotate_eval.json"><code>annotate_eval.json</code></a>.</p>
+</section>
+
+<section id="quickstart">
+  <h2>Quick start</h2>
+  <p class="sub">Python ≥ 3.12, managed with <a href="https://github.com/astral-sh/uv">uv</a>.</p>
+<pre><code>git clone https://github.com/chewing-void/dataqc && cd dataqc
+uv sync
+python scripts_download.py lerobot/droid_100                 <span class="c"># -> data/lerobot__droid_100</span>
+
+dataqc scan      data/lerobot__droid_100 --out out/droid --cache cache/droid
+dataqc bench     data/lerobot__droid_100 --out out/droid --cache cache/droid --n 40
+dataqc audit     data/lerobot__droid_100 --scan out/droid --out out/droid_audit --cache cache/droid
+<span class="c">#   open out/droid_audit/index.html, label each alert, export labels.json</span>
+dataqc precision out/droid_audit/items.json labels.json
+dataqc annotate  data/lerobot__droid_100 --out out/droid</code></pre>
+  <ul class="tight">
+    <li>Thresholds live in <code>src/dataqc/ops.py</code> → <code>DEFAULT_CFG</code>; override them with <code>--cfg my.json</code>.</li>
+    <li>State layouts that <code>info.json</code> does not describe (e.g. DROID's Euler angles) are set in <code>scan.PRESETS</code>.</li>
+    <li>The gripper is assumed to be the last state/action dimension (<code>--gripper-dim</code> to change); a constant gripper channel disables the gripper operator.</li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    dataqc · MIT License · <a href="https://github.com/chewing-void/dataqc">github.com/chewing-void/dataqc</a><br>
+    Example frames are from the public <code>lerobot/utaustin_mutex</code> dataset on the Hugging Face Hub.
+  </div>
+</footer>
+
+<script>
+(function () {
+  // ---------- precision chart (held-out audit) ----------
+  var P = [
+    { op: "static",  p: 1.00, lo: 0.72, hi: 1.00, tp: 10, fp: 0,  n: 10 },
+    { op: "image",   p: 0.85, lo: 0.64, hi: 0.95, tp: 17, fp: 3,  n: 284 },
+    { op: "spike",   p: 0.29, lo: 0.12, hi: 0.55, tp: 4,  fp: 10, n: 14 },
+    { op: "gripper", p: 0.13, lo: 0.02, hi: 0.47, tp: 1,  fp: 7,  n: 8 }
+  ];
+  var host = document.getElementById("prec");
+  var ns = "http://www.w3.org/2000/svg";
+  var tip = document.createElement("div"); tip.className = "tip"; host.appendChild(tip);
+  var svg = null;
+  function draw() {
+    var W = Math.max(280, Math.round(host.clientWidth || 720));
+    var narrow = W < 520;
+    var L = narrow ? 76 : 150, R = 48, rowH = 40, top = 8, H = top + P.length * rowH + 26;
+    var x = function (v) { return L + v * (W - L - R); };
+    if (svg) svg.remove();
+    svg = document.createElementNS(ns, "svg");
+    svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+    svg.setAttribute("width", W); svg.setAttribute("height", H);
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", "Held-out precision by operator: static 1.00, image 0.85, spike 0.29, gripper 0.13");
+    function el(tag, attrs, text) {
+      var e = document.createElementNS(ns, tag);
+      for (var k in attrs) e.setAttribute(k, attrs[k]);
+      if (text != null) e.textContent = text;
+      svg.appendChild(e); return e;
+    }
+    (narrow ? [0, 0.5, 1] : [0, 0.25, 0.5, 0.75, 1]).forEach(function (t) {
+      el("line", { x1: x(t), x2: x(t), y1: top, y2: top + P.length * rowH, class: "grid" });
+      el("text", { x: x(t), y: H - 6, "text-anchor": "middle", class: "axis" }, t.toFixed(2));
+    });
+    P.forEach(function (d, i) {
+      var cy = top + i * rowH + rowH / 2;
+      var hit = el("rect", { x: 0, y: top + i * rowH + 2, width: W, height: rowH - 4, rx: 6, class: "hit" });
+      el("text", { x: 0, y: cy - 2, class: "lbl" }, d.op);
+      el("text", { x: 0, y: cy + 14, class: "lbl2" }, d.n + " alerts");
+      el("line", { x1: x(d.lo), x2: x(d.hi), y1: cy, y2: cy, class: "ci" });
+      el("circle", { cx: x(d.p), cy: cy, r: 6, class: "dot" });
+      el("text", { x: W - R + 12, y: cy + 4, class: "val" }, d.p.toFixed(2));
+      var show = function (ev) {
+        tip.innerHTML = "<b>" + d.op + "</b><br>" + d.tp + " true / " + d.fp + " false<br>precision " + d.p.toFixed(2) +
+          " [" + d.lo.toFixed(2) + ", " + d.hi.toFixed(2) + "]<br>" + d.n + " alerts on the held-out set";
+        var r = host.getBoundingClientRect();
+        var px = ev.clientX - r.left + 14, py = ev.clientY - r.top + 14;
+        tip.classList.add("on");
+        var tw = tip.offsetWidth;
+        if (px + tw > r.width) px = ev.clientX - r.left - tw - 14;
+        tip.style.left = Math.max(0, px) + "px"; tip.style.top = py + "px";
+      };
+      hit.addEventListener("mousemove", show);
+      hit.addEventListener("mouseleave", function () { tip.classList.remove("on"); });
+    });
+    host.insertBefore(svg, tip);
+  }
+  draw();
+  var lastW = host.clientWidth;
+  window.addEventListener("resize", function () { if (host.clientWidth !== lastW) { lastW = host.clientWidth; draw(); } });
+
+  // ---------- recall heatmap (held-out injection benchmark) ----------
+  // [injector, target op, unit, [strength, recall, lo, hi, belowThreshold]...]
+  var B = [
+    ["Dropped frames", "timing", "frames", [[1, 1.00, .91, 1, 0], [3, 1.00, .91, 1, 0], [10, 1.00, .91, 1, 0]]],
+    ["Timestamp jitter", "timing", "× period", [[0.1, 0.00, 0, .09, 1], [0.3, 1.00, .91, 1, 0], [0.6, 1.00, .91, 1, 0]]],
+    ["Idle insertion", "static", "s", [[1, 0.00, 0, .09, 1], [2, 1.00, .91, 1, 0], [4, 1.00, .91, 1, 0]]],
+    ["Action spike", "spike", "× p99 resid.", [[2, 0.00, 0, .09, 1], [4, 1.00, .91, 1, 0], [8, 1.00, .91, 1, 0]]],
+    ["Gripper chatter", "gripper", "toggles", [[2, 0.35, .22, .51, 1], [4, 1.00, .91, 1, 0], [6, 1.00, .91, 1, 0]]],
+    ["Blur", "image", "σ px", [[1, 0.70, .55, .82, 0], [2, 1.00, .91, 1, 0], [4, 1.00, .91, 1, 0]]],
+    ["Under-exposure", "image", "gain", [[0.5, 0.00, 0, .09, 0], [0.25, 1.00, .91, 1, 0], [0.1, 1.00, .91, 1, 0]]],
+    ["Camera freeze", "image", "s", [[0.3, 0.00, 0, .09, 1], [0.6, 0.97, .87, 1, 0], [1.2, 1.00, .91, 1, 0]]],
+    ["Near-duplicate", "duplicate", "× step", [[0.01, 1.00, .91, 1, 0], [0.1, 1.00, .91, 1, 0], [0.5, 1.00, .91, 1, 0]]],
+    ["Action–state shift", "consistency", "frames", [[1, 0.03, 0, .13, 0], [2, 0.07, .03, .20, 0], [4, 0.68, .52, .80, 0]]],
+    ["Video offset", "sync", "frames", [[1, 0.00, 0, .09, 1], [2, 0.03, 0, .13, 0], [4, 0.15, .07, .29, 0]]]
+  ];
+  var steps = ["--h0", "--h1", "--h2", "--h3", "--h4"];
+  function cell(v) {
+    var i = v >= 0.95 ? 4 : v >= 0.6 ? 3 : v >= 0.3 ? 2 : v >= 0.1 ? 1 : 0;
+    return { bg: "var(" + steps[i] + ")", ink: i >= 3 ? "var(--h-ink-hi)" : "var(--h-ink-lo)" };
+  }
+  var t = document.getElementById("heat");
+  var head = "<thead><tr><th>Corruption <span style='font-weight:400'>(target operator)</span></th>" +
+    "<th class='num' style='text-align:center'>Weak</th><th class='num' style='text-align:center'>Medium</th><th class='num' style='text-align:center'>Strong</th></tr></thead><tbody>";
+  var body = B.map(function (r) {
+    return "<tr><td class='name'>" + r[0] + "<span class='op'>" + r[1] + "</span></td>" + r[3].map(function (c) {
+      var s = cell(c[1]);
+      var title = r[0] + ", strength " + c[0] + " " + r[2] + ": recall " + c[1].toFixed(2) + " [" + c[2].toFixed(2) + ", " + c[3].toFixed(2) + "]" + (c[4] ? " (below threshold by design)" : "");
+      return "<td class='c" + (c[4] ? " below" : "") + "' style='background:" + s.bg + ";color:" + s.ink + "' title='" + title + "'>" +
+        c[1].toFixed(2) + "<span class='s'>" + c[0] + " " + (c[0] === 1 && r[2] === "frames" ? "frame" : r[2]) + "</span></td>";
+    }).join("") + "</tr>";
+  }).join("");
+  t.innerHTML = head + body + "</tbody>";
+})();
+</script>
+</body>
+</html>
