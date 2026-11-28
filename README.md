@@ -1,5 +1,7 @@
 # dataqc
 
+**Project page: https://chewing-void.github.io/dataqc/**
+
 Physical / semantic quality control for [LeRobot](https://github.com/huggingface/lerobot) robot-learning datasets (v2.1 and v3.0),
 with an **injection benchmark** (per-operator recall on corruptions with known ground truth) and **human audits** (precision on real alerts).
 
