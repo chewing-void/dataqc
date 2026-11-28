@@ -1,0 +1,47 @@
+{
+  "dataset": "data/lerobot__berkeley_cable_routing",
+  "version": "v3.0",
+  "fps": 10.0,
+  "episodes": 1647,
+  "cameras": [
+    "observation.images.top_image",
+    "observation.images.wrist225_image",
+    "observation.images.wrist45_image",
+    "observation.images.image"
+  ],
+  "consistency_lag": 0,
+  "consistency_r2": {
+    "-5": 0.049,
+    "-4": 0.062,
+    "-3": 0.084,
+    "-2": 0.129,
+    "-1": 0.218,
+    "0": 0.411,
+    "1": 0.408,
+    "2": 0.168,
+    "3": 0.107,
+    "4": 0.081,
+    "5": 0.061
+  },
+  "sync_lag": {
+    "observation.images.top_image": 0,
+    "observation.images.wrist225_image": 0,
+    "observation.images.wrist45_image": 0,
+    "observation.images.image": 0
+  },
+  "flag_counts": {
+    "timing": 0,
+    "static": 0,
+    "spike": 0,
+    "gripper": 0,
+    "consistency": 11,
+    "sync": 4,
+    "image": 0,
+    "duplicate": 0
+  },
+  "clean_episodes": 1632,
+  "duplicate_pairs": [],
+  "duplicate_dist_threshold": 0.0215,
+  "stray_data_files": 1000,
+  "gripper": false
+}

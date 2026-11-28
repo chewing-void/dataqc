@@ -1,0 +1,72 @@
+{
+ "per_op": {
+  "lerobot__utaustin_mutex/static": {
+   "tp": 10,
+   "fp": 0,
+   "unsure": 0,
+   "unlabelled": 0,
+   "precision": 1.0,
+   "ci95": [
+    0.722,
+    1.0
+   ]
+  },
+  "lerobot__utaustin_mutex/spike": {
+   "tp": 4,
+   "fp": 10,
+   "unsure": 0,
+   "unlabelled": 0,
+   "precision": 0.286,
+   "ci95": [
+    0.117,
+    0.546
+   ]
+  },
+  "lerobot__utaustin_mutex/gripper": {
+   "tp": 1,
+   "fp": 7,
+   "unsure": 0,
+   "unlabelled": 0,
+   "precision": 0.125,
+   "ci95": [
+    0.022,
+    0.471
+   ]
+  },
+  "lerobot__utaustin_mutex/consistency": {
+   "tp": 0,
+   "fp": 0,
+   "unsure": 3,
+   "unlabelled": 0,
+   "precision": null,
+   "ci95": [
+    NaN,
+    NaN
+   ]
+  },
+  "lerobot__utaustin_mutex/sync": {
+   "tp": 1,
+   "fp": 1,
+   "unsure": 4,
+   "unlabelled": 0,
+   "precision": 0.5,
+   "ci95": [
+    0.095,
+    0.905
+   ]
+  },
+  "lerobot__utaustin_mutex/image": {
+   "tp": 17,
+   "fp": 3,
+   "unsure": 0,
+   "unlabelled": 0,
+   "precision": 0.85,
+   "ci95": [
+    0.64,
+    0.948
+   ]
+  }
+ },
+ "sample_precision": 0.6111111111111112,
+ "alert_weighted_precision": 0.8056024844720496
+}

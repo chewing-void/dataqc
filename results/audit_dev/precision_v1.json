@@ -1,0 +1,90 @@
+{
+ "lerobot__droid_100/static": {
+  "tp": 20,
+  "fp": 0,
+  "unsure": 0,
+  "unlabelled": 0,
+  "precision": 1.0,
+  "ci95": [
+   0.839,
+   1.0
+  ]
+ },
+ "lerobot__droid_100/spike": {
+  "tp": 0,
+  "fp": 12,
+  "unsure": 0,
+  "unlabelled": 0,
+  "precision": 0.0,
+  "ci95": [
+   0.0,
+   0.243
+  ]
+ },
+ "lerobot__droid_100/gripper": {
+  "tp": 2,
+  "fp": 0,
+  "unsure": 0,
+  "unlabelled": 0,
+  "precision": 1.0,
+  "ci95": [
+   0.342,
+   1.0
+  ]
+ },
+ "lerobot__droid_100/consistency": {
+  "tp": 0,
+  "fp": 2,
+  "unsure": 1,
+  "unlabelled": 0,
+  "precision": 0.0,
+  "ci95": [
+   0.0,
+   0.658
+  ]
+ },
+ "lerobot__droid_100/sync": {
+  "tp": 0,
+  "fp": 0,
+  "unsure": 3,
+  "unlabelled": 0,
+  "precision": null,
+  "ci95": [
+   NaN,
+   NaN
+  ]
+ },
+ "lerobot__droid_100/image": {
+  "tp": 7,
+  "fp": 3,
+  "unsure": 0,
+  "unlabelled": 0,
+  "precision": 0.7,
+  "ci95": [
+   0.397,
+   0.892
+  ]
+ },
+ "lerobot__berkeley_cable_routing/consistency": {
+  "tp": 0,
+  "fp": 10,
+  "unsure": 2,
+  "unlabelled": 0,
+  "precision": 0.0,
+  "ci95": [
+   0.0,
+   0.278
+  ]
+ },
+ "lerobot__berkeley_cable_routing/sync": {
+  "tp": 0,
+  "fp": 8,
+  "unsure": 4,
+  "unlabelled": 0,
+  "precision": 0.0,
+  "ci95": [
+   0.0,
+   0.324
+  ]
+ }
+}

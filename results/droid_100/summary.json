@@ -1,0 +1,51 @@
+{
+  "dataset": "data/lerobot__droid_100",
+  "version": "v3.0",
+  "fps": 15.0,
+  "episodes": 100,
+  "cameras": [
+    "observation.images.exterior_image_1_left",
+    "observation.images.exterior_image_2_left",
+    "observation.images.wrist_image_left"
+  ],
+  "consistency_lag": 1,
+  "consistency_r2": {
+    "-8": 0.161,
+    "-7": 0.199,
+    "-6": 0.246,
+    "-5": 0.307,
+    "-4": 0.38,
+    "-3": 0.467,
+    "-2": 0.563,
+    "-1": 0.661,
+    "0": 0.75,
+    "1": 0.812,
+    "2": 0.811,
+    "3": 0.757,
+    "4": 0.673,
+    "5": 0.575,
+    "6": 0.477,
+    "7": 0.388,
+    "8": 0.311
+  },
+  "sync_lag": {
+    "observation.images.wrist_image_left": 0,
+    "observation.images.exterior_image_2_left": -1,
+    "observation.images.exterior_image_1_left": -1
+  },
+  "flag_counts": {
+    "timing": 0,
+    "static": 21,
+    "spike": 0,
+    "gripper": 2,
+    "consistency": 3,
+    "sync": 1,
+    "image": 10,
+    "duplicate": 0
+  },
+  "clean_episodes": 68,
+  "duplicate_pairs": [],
+  "duplicate_dist_threshold": 0.0795,
+  "stray_data_files": 0,
+  "gripper": true
+}

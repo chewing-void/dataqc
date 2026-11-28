@@ -1,0 +1,1761 @@
+[
+ {
+  "id": "mutex_static_ep152",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "static",
+  "episode": 152,
+  "img": "img/mutex_static_ep152.jpg",
+  "clip": "clip/mutex_static_ep152.mp4",
+  "clip_range": [
+   0,
+   46
+  ],
+  "info": {
+   "idle_seconds": 1.3,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    26,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "mutex_static_ep195",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "static",
+  "episode": 195,
+  "img": "img/mutex_static_ep195.jpg",
+  "clip": "clip/mutex_static_ep195.mp4",
+  "clip_range": [
+   0,
+   47
+  ],
+  "info": {
+   "idle_seconds": 1.35,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    27,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "mutex_static_ep225",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "static",
+  "episode": 225,
+  "img": "img/mutex_static_ep225.jpg",
+  "clip": "clip/mutex_static_ep225.mp4",
+  "clip_range": [
+   0,
+   46
+  ],
+  "info": {
+   "idle_seconds": 1.3,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    26,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "mutex_static_ep294",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "static",
+  "episode": 294,
+  "img": "img/mutex_static_ep294.jpg",
+  "clip": "clip/mutex_static_ep294.mp4",
+  "clip_range": [
+   0,
+   46
+  ],
+  "info": {
+   "idle_seconds": 1.3,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    26,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "mutex_static_ep556",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "static",
+  "episode": 556,
+  "img": "img/mutex_static_ep556.jpg",
+  "clip": "clip/mutex_static_ep556.mp4",
+  "clip_range": [
+   0,
+   46
+  ],
+  "info": {
+   "idle_seconds": 1.3,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    26,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "mutex_static_ep782",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "static",
+  "episode": 782,
+  "img": "img/mutex_static_ep782.jpg",
+  "clip": "clip/mutex_static_ep782.mp4",
+  "clip_range": [
+   0,
+   46
+  ],
+  "info": {
+   "idle_seconds": 1.3,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    26,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "mutex_static_ep800",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "static",
+  "episode": 800,
+  "img": "img/mutex_static_ep800.jpg",
+  "clip": "clip/mutex_static_ep800.mp4",
+  "clip_range": [
+   0,
+   46
+  ],
+  "info": {
+   "idle_seconds": 1.3,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    26,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "mutex_static_ep810",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "static",
+  "episode": 810,
+  "img": "img/mutex_static_ep810.jpg",
+  "clip": "clip/mutex_static_ep810.mp4",
+  "clip_range": [
+   0,
+   46
+  ],
+  "info": {
+   "idle_seconds": 1.3,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    26,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "mutex_static_ep856",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "static",
+  "episode": 856,
+  "img": "img/mutex_static_ep856.jpg",
+  "clip": "clip/mutex_static_ep856.mp4",
+  "clip_range": [
+   0,
+   47
+  ],
+  "info": {
+   "idle_seconds": 1.35,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    27,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "mutex_static_ep1156",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "static",
+  "episode": 1156,
+  "img": "img/mutex_static_ep1156.jpg",
+  "clip": "clip/mutex_static_ep1156.mp4",
+  "clip_range": [
+   0,
+   46
+  ],
+  "info": {
+   "idle_seconds": 1.3,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    26,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "mutex_spike_ep195",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "spike",
+  "episode": 195,
+  "img": "img/mutex_spike_ep195.jpg",
+  "clip": "clip/mutex_spike_ep195.mp4",
+  "clip_range": [
+   149,
+   190
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 4.1
+  },
+  "segments": [
+   [
+    169,
+    170,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "mutex_spike_ep264",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "spike",
+  "episode": 264,
+  "img": "img/mutex_spike_ep264.jpg",
+  "clip": "clip/mutex_spike_ep264.mp4",
+  "clip_range": [
+   82,
+   123
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 4.3
+  },
+  "segments": [
+   [
+    102,
+    103,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "mutex_spike_ep287",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "spike",
+  "episode": 287,
+  "img": "img/mutex_spike_ep287.jpg",
+  "clip": "clip/mutex_spike_ep287.mp4",
+  "clip_range": [
+   299,
+   340
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 3.2
+  },
+  "segments": [
+   [
+    319,
+    320,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "mutex_spike_ep472",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "spike",
+  "episode": 472,
+  "img": "img/mutex_spike_ep472.jpg",
+  "clip": "clip/mutex_spike_ep472.mp4",
+  "clip_range": [
+   130,
+   171
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 3.9
+  },
+  "segments": [
+   [
+    150,
+    151,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "mutex_spike_ep858",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "spike",
+  "episode": 858,
+  "img": "img/mutex_spike_ep858.jpg",
+  "clip": "clip/mutex_spike_ep858.mp4",
+  "clip_range": [
+   124,
+   165
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 4.3
+  },
+  "segments": [
+   [
+    144,
+    145,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "mutex_spike_ep972",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "spike",
+  "episode": 972,
+  "img": "img/mutex_spike_ep972.jpg",
+  "clip": "clip/mutex_spike_ep972.mp4",
+  "clip_range": [
+   97,
+   138
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 3.4
+  },
+  "segments": [
+   [
+    117,
+    118,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "mutex_spike_ep975",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "spike",
+  "episode": 975,
+  "img": "img/mutex_spike_ep975.jpg",
+  "clip": "clip/mutex_spike_ep975.mp4",
+  "clip_range": [
+   132,
+   173
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 4.9
+  },
+  "segments": [
+   [
+    152,
+    153,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "mutex_spike_ep1007",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "spike",
+  "episode": 1007,
+  "img": "img/mutex_spike_ep1007.jpg",
+  "clip": "clip/mutex_spike_ep1007.mp4",
+  "clip_range": [
+   249,
+   290
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 4.9
+  },
+  "segments": [
+   [
+    269,
+    270,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "mutex_spike_ep1013",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "spike",
+  "episode": 1013,
+  "img": "img/mutex_spike_ep1013.jpg",
+  "clip": "clip/mutex_spike_ep1013.mp4",
+  "clip_range": [
+   95,
+   136
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 4.3
+  },
+  "segments": [
+   [
+    115,
+    116,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "mutex_spike_ep1131",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "spike",
+  "episode": 1131,
+  "img": "img/mutex_spike_ep1131.jpg",
+  "clip": "clip/mutex_spike_ep1131.mp4",
+  "clip_range": [
+   133,
+   155
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 3.2
+  },
+  "segments": [
+   [
+    153,
+    154,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "mutex_spike_ep1167",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "spike",
+  "episode": 1167,
+  "img": "img/mutex_spike_ep1167.jpg",
+  "clip": "clip/mutex_spike_ep1167.mp4",
+  "clip_range": [
+   144,
+   185
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 4.6
+  },
+  "segments": [
+   [
+    164,
+    165,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "mutex_spike_ep1255",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "spike",
+  "episode": 1255,
+  "img": "img/mutex_spike_ep1255.jpg",
+  "clip": "clip/mutex_spike_ep1255.mp4",
+  "clip_range": [
+   154,
+   178
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 4.8
+  },
+  "segments": [
+   [
+    174,
+    175,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "mutex_spike_ep1262",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "spike",
+  "episode": 1262,
+  "img": "img/mutex_spike_ep1262.jpg",
+  "clip": "clip/mutex_spike_ep1262.mp4",
+  "clip_range": [
+   409,
+   435
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 4.3
+  },
+  "segments": [
+   [
+    429,
+    430,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "mutex_spike_ep1418",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "spike",
+  "episode": 1418,
+  "img": "img/mutex_spike_ep1418.jpg",
+  "clip": "clip/mutex_spike_ep1418.mp4",
+  "clip_range": [
+   137,
+   174
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 3.2
+  },
+  "segments": [
+   [
+    157,
+    158,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "mutex_gripper_ep33",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "gripper",
+  "episode": 33,
+  "img": "img/mutex_gripper_ep33.jpg",
+  "clip": "clip/mutex_gripper_ep33.mp4",
+  "clip_range": [
+   130,
+   169
+  ],
+  "info": {
+   "toggles": 4,
+   "max_toggles_in_window": 3
+  },
+  "segments": [
+   [
+    150,
+    170,
+    "chatter"
+   ]
+  ],
+  "question": "算子说：夹爪指令 1 秒内反复开合。确实来回抖动 → 真问题；只是一次正常的抓或放 → 误报。"
+ },
+ {
+  "id": "mutex_gripper_ep203",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "gripper",
+  "episode": 203,
+  "img": "img/mutex_gripper_ep203.jpg",
+  "clip": "clip/mutex_gripper_ep203.mp4",
+  "clip_range": [
+   109,
+   151
+  ],
+  "info": {
+   "toggles": 4,
+   "max_toggles_in_window": 3
+  },
+  "segments": [
+   [
+    129,
+    149,
+    "chatter"
+   ]
+  ],
+  "question": "算子说：夹爪指令 1 秒内反复开合。确实来回抖动 → 真问题；只是一次正常的抓或放 → 误报。"
+ },
+ {
+  "id": "mutex_gripper_ep743",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "gripper",
+  "episode": 743,
+  "img": "img/mutex_gripper_ep743.jpg",
+  "clip": "clip/mutex_gripper_ep743.mp4",
+  "clip_range": [
+   328,
+   379
+  ],
+  "info": {
+   "toggles": 6,
+   "max_toggles_in_window": 3
+  },
+  "segments": [
+   [
+    348,
+    368,
+    "chatter"
+   ]
+  ],
+  "question": "算子说：夹爪指令 1 秒内反复开合。确实来回抖动 → 真问题；只是一次正常的抓或放 → 误报。"
+ },
+ {
+  "id": "mutex_gripper_ep827",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "gripper",
+  "episode": 827,
+  "img": "img/mutex_gripper_ep827.jpg",
+  "clip": "clip/mutex_gripper_ep827.mp4",
+  "clip_range": [
+   84,
+   144
+  ],
+  "info": {
+   "toggles": 4,
+   "max_toggles_in_window": 3
+  },
+  "segments": [
+   [
+    104,
+    124,
+    "chatter"
+   ]
+  ],
+  "question": "算子说：夹爪指令 1 秒内反复开合。确实来回抖动 → 真问题；只是一次正常的抓或放 → 误报。"
+ },
+ {
+  "id": "mutex_gripper_ep880",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "gripper",
+  "episode": 880,
+  "img": "img/mutex_gripper_ep880.jpg",
+  "clip": "clip/mutex_gripper_ep880.mp4",
+  "clip_range": [
+   70,
+   130
+  ],
+  "info": {
+   "toggles": 4,
+   "max_toggles_in_window": 3
+  },
+  "segments": [
+   [
+    90,
+    110,
+    "chatter"
+   ]
+  ],
+  "question": "算子说：夹爪指令 1 秒内反复开合。确实来回抖动 → 真问题；只是一次正常的抓或放 → 误报。"
+ },
+ {
+  "id": "mutex_gripper_ep970",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "gripper",
+  "episode": 970,
+  "img": "img/mutex_gripper_ep970.jpg",
+  "clip": "clip/mutex_gripper_ep970.mp4",
+  "clip_range": [
+   203,
+   263
+  ],
+  "info": {
+   "toggles": 6,
+   "max_toggles_in_window": 3
+  },
+  "segments": [
+   [
+    223,
+    243,
+    "chatter"
+   ]
+  ],
+  "question": "算子说：夹爪指令 1 秒内反复开合。确实来回抖动 → 真问题；只是一次正常的抓或放 → 误报。"
+ },
+ {
+  "id": "mutex_gripper_ep1398",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "gripper",
+  "episode": 1398,
+  "img": "img/mutex_gripper_ep1398.jpg",
+  "clip": "clip/mutex_gripper_ep1398.mp4",
+  "clip_range": [
+   140,
+   186
+  ],
+  "info": {
+   "toggles": 4,
+   "max_toggles_in_window": 3
+  },
+  "segments": [
+   [
+    160,
+    180,
+    "chatter"
+   ]
+  ],
+  "question": "算子说：夹爪指令 1 秒内反复开合。确实来回抖动 → 真问题；只是一次正常的抓或放 → 误报。"
+ },
+ {
+  "id": "mutex_gripper_ep1419",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "gripper",
+  "episode": 1419,
+  "img": "img/mutex_gripper_ep1419.jpg",
+  "clip": "clip/mutex_gripper_ep1419.mp4",
+  "clip_range": [
+   344,
+   399
+  ],
+  "info": {
+   "toggles": 6,
+   "max_toggles_in_window": 3
+  },
+  "segments": [
+   [
+    364,
+    384,
+    "chatter"
+   ]
+  ],
+  "question": "算子说：夹爪指令 1 秒内反复开合。确实来回抖动 → 真问题；只是一次正常的抓或放 → 误报。"
+ },
+ {
+  "id": "mutex_consistency_ep370",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "consistency",
+  "episode": 370,
+  "img": "img/mutex_consistency_ep370.jpg",
+  "clip": "clip/mutex_consistency_ep370.mp4",
+  "clip_range": [
+   0,
+   209
+  ],
+  "info": {
+   "residual": 0.815,
+   "robust_z": 4.5,
+   "dataset_lag": 3,
+   "episode_best_lag": 2,
+   "best_valid_lag": 2,
+   "lag_shift": false,
+   "lag_testable": true
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "mutex_consistency_ep1071",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "consistency",
+  "episode": 1071,
+  "img": "img/mutex_consistency_ep1071.jpg",
+  "clip": "clip/mutex_consistency_ep1071.mp4",
+  "clip_range": [
+   0,
+   182
+  ],
+  "info": {
+   "residual": 0.786,
+   "robust_z": 4.1,
+   "dataset_lag": 3,
+   "episode_best_lag": 1,
+   "best_valid_lag": 1,
+   "lag_shift": false,
+   "lag_testable": true
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "mutex_consistency_ep1300",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "consistency",
+  "episode": 1300,
+  "img": "img/mutex_consistency_ep1300.jpg",
+  "clip": "clip/mutex_consistency_ep1300.mp4",
+  "clip_range": [
+   0,
+   199
+  ],
+  "info": {
+   "residual": 0.815,
+   "robust_z": 4.5,
+   "dataset_lag": 3,
+   "episode_best_lag": 4,
+   "best_valid_lag": 4,
+   "lag_shift": false,
+   "lag_testable": true
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "mutex_sync_ep538",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "sync",
+  "episode": 538,
+  "img": "img/mutex_sync_ep538.jpg",
+  "clip": "clip/mutex_sync_ep538.mp4",
+  "clip_range": [
+   0,
+   186
+  ],
+  "info": {
+   "image": {
+    "lag": -2,
+    "corr": 0.15
+   },
+   "wrist_image": {
+    "lag": -3,
+    "corr": 0.38
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "mutex_sync_ep681",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "sync",
+  "episode": 681,
+  "img": "img/mutex_sync_ep681.jpg",
+  "clip": "clip/mutex_sync_ep681.mp4",
+  "clip_range": [
+   0,
+   213
+  ],
+  "info": {
+   "observation.images.image": {
+    "frame_count_mismatch": -213
+   },
+   "wrist_image": {
+    "lag": -5,
+    "corr": 0.14
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "mutex_sync_ep691",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "sync",
+  "episode": 691,
+  "img": "img/mutex_sync_ep691.jpg",
+  "clip": "clip/mutex_sync_ep691.mp4",
+  "clip_range": [
+   0,
+   165
+  ],
+  "info": {
+   "image": {
+    "lag": -2,
+    "corr": 0.27
+   },
+   "wrist_image": {
+    "lag": 4,
+    "corr": 0.32
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "mutex_sync_ep722",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "sync",
+  "episode": 722,
+  "img": "img/mutex_sync_ep722.jpg",
+  "clip": "clip/mutex_sync_ep722.mp4",
+  "clip_range": [
+   0,
+   139
+  ],
+  "info": {
+   "image": {
+    "lag": -1,
+    "corr": 0.23
+   },
+   "wrist_image": {
+    "lag": -4,
+    "corr": 0.34
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "mutex_sync_ep1376",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "sync",
+  "episode": 1376,
+  "img": "img/mutex_sync_ep1376.jpg",
+  "clip": "clip/mutex_sync_ep1376.mp4",
+  "clip_range": [
+   0,
+   343
+  ],
+  "info": {
+   "observation.images.image": {
+    "frame_count_mismatch": -343
+   },
+   "wrist_image": {
+    "lag": 0,
+    "corr": 0.42
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "mutex_sync_ep1378",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "sync",
+  "episode": 1378,
+  "img": "img/mutex_sync_ep1378.jpg",
+  "clip": "clip/mutex_sync_ep1378.mp4",
+  "clip_range": [
+   0,
+   140
+  ],
+  "info": {
+   "image": {
+    "lag": -4,
+    "corr": 0.23
+   },
+   "wrist_image": {
+    "lag": -2,
+    "corr": 0.43
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "mutex_image_ep9",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 9,
+  "img": "img/mutex_image_ep9.jpg",
+  "clip": "clip/mutex_image_ep9.mp4",
+  "clip_range": [
+   0,
+   168
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.68,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.036,
+    "sharp_vs_cam": 0.11,
+    "freeze_frames": 0,
+    "why": [
+     "whole_blur"
+    ]
+   }
+  },
+  "segments": [],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep46",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 46,
+  "img": "img/mutex_image_ep46.jpg",
+  "clip": "clip/mutex_image_ep46.mp4",
+  "clip_range": [
+   82,
+   127
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.7,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.267,
+    "exposure_frac": 0.073,
+    "sharp_vs_cam": 0.59,
+    "freeze_frames": 0,
+    "why": [
+     "blur"
+    ]
+   }
+  },
+  "segments": [
+   [
+    102,
+    107,
+    "blur:wrist_image"
+   ],
+   [
+    108,
+    112,
+    "blur:wrist_image"
+   ],
+   [
+    146,
+    182,
+    "blur:wrist_image"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep94",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 94,
+  "img": "img/mutex_image_ep94.jpg",
+  "clip": "clip/mutex_image_ep94.mp4",
+  "clip_range": [
+   85,
+   129
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.73,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.252,
+    "exposure_frac": 0.024,
+    "sharp_vs_cam": 0.55,
+    "freeze_frames": 0,
+    "why": [
+     "blur"
+    ]
+   }
+  },
+  "segments": [
+   [
+    105,
+    109,
+    "blur:wrist_image"
+   ],
+   [
+    117,
+    120,
+    "blur:wrist_image"
+   ],
+   [
+    154,
+    198,
+    "blur:wrist_image"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep217",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 217,
+  "img": "img/mutex_image_ep217.jpg",
+  "clip": "clip/mutex_image_ep217.mp4",
+  "clip_range": [
+   20,
+   78
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.6,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.237,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.96,
+    "freeze_frames": 0,
+    "why": [
+     "blur"
+    ]
+   }
+  },
+  "segments": [
+   [
+    40,
+    58,
+    "blur:wrist_image"
+   ],
+   [
+    59,
+    82,
+    "blur:wrist_image"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep343",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 343,
+  "img": "img/mutex_image_ep343.jpg",
+  "clip": "clip/mutex_image_ep343.mp4",
+  "clip_range": [
+   0,
+   174
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.75,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.075,
+    "sharp_vs_cam": 0.08,
+    "freeze_frames": 0,
+    "why": [
+     "whole_blur"
+    ]
+   }
+  },
+  "segments": [],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep377",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 377,
+  "img": "img/mutex_image_ep377.jpg",
+  "clip": "clip/mutex_image_ep377.mp4",
+  "clip_range": [
+   0,
+   182
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.77,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.066,
+    "sharp_vs_cam": 0.07,
+    "freeze_frames": 0,
+    "why": [
+     "whole_blur"
+    ]
+   }
+  },
+  "segments": [],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep712",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 712,
+  "img": "img/mutex_image_ep712.jpg",
+  "clip": "clip/mutex_image_ep712.mp4",
+  "clip_range": [
+   0,
+   160
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.57,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.056,
+    "sharp_vs_cam": 0.07,
+    "freeze_frames": 0,
+    "why": [
+     "whole_blur"
+    ]
+   }
+  },
+  "segments": [],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep751",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 751,
+  "img": "img/mutex_image_ep751.jpg",
+  "clip": "clip/mutex_image_ep751.mp4",
+  "clip_range": [
+   94,
+   138
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.7,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.355,
+    "exposure_frac": 0.02,
+    "sharp_vs_cam": 3.14,
+    "freeze_frames": 0,
+    "why": [
+     "blur"
+    ]
+   }
+  },
+  "segments": [
+   [
+    114,
+    118,
+    "blur:wrist_image"
+   ],
+   [
+    140,
+    142,
+    "blur:wrist_image"
+   ],
+   [
+    255,
+    388,
+    "blur:wrist_image"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep823",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 823,
+  "img": "img/mutex_image_ep823.jpg",
+  "clip": "clip/mutex_image_ep823.mp4",
+  "clip_range": [
+   0,
+   169
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 1.26,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.012,
+    "sharp_vs_cam": 0.04,
+    "freeze_frames": 0,
+    "why": [
+     "whole_blur"
+    ]
+   }
+  },
+  "segments": [],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep855",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 855,
+  "img": "img/mutex_image_ep855.jpg",
+  "clip": "clip/mutex_image_ep855.mp4",
+  "clip_range": [
+   36,
+   148
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 1.29,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.217,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 5.26,
+    "freeze_frames": 0,
+    "why": [
+     "blur"
+    ]
+   }
+  },
+  "segments": [
+   [
+    56,
+    128,
+    "blur:wrist_image"
+   ],
+   [
+    147,
+    164,
+    "blur:wrist_image"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep887",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 887,
+  "img": "img/mutex_image_ep887.jpg",
+  "clip": "clip/mutex_image_ep887.mp4",
+  "clip_range": [
+   101,
+   150
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.66,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.307,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.87,
+    "freeze_frames": 0,
+    "why": [
+     "blur"
+    ]
+   }
+  },
+  "segments": [
+   [
+    121,
+    130,
+    "blur:wrist_image"
+   ],
+   [
+    137,
+    191,
+    "blur:wrist_image"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep888",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 888,
+  "img": "img/mutex_image_ep888.jpg",
+  "clip": "clip/mutex_image_ep888.mp4",
+  "clip_range": [
+   0,
+   122
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 1.59,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.082,
+    "sharp_vs_cam": 0.15,
+    "freeze_frames": 0,
+    "why": [
+     "whole_blur"
+    ]
+   }
+  },
+  "segments": [],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep912",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 912,
+  "img": "img/mutex_image_ep912.jpg",
+  "clip": "clip/mutex_image_ep912.mp4",
+  "clip_range": [
+   17,
+   101
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 1.38,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.284,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 4.24,
+    "freeze_frames": 0,
+    "why": [
+     "blur"
+    ]
+   }
+  },
+  "segments": [
+   [
+    37,
+    81,
+    "blur:wrist_image"
+   ],
+   [
+    89,
+    102,
+    "blur:wrist_image"
+   ],
+   [
+    108,
+    111,
+    "blur:wrist_image"
+   ],
+   [
+    113,
+    137,
+    "blur:wrist_image"
+   ],
+   [
+    138,
+    148,
+    "blur:wrist_image"
+   ],
+   [
+    156,
+    174,
+    "blur:wrist_image"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep913",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 913,
+  "img": "img/mutex_image_ep913.jpg",
+  "clip": "clip/mutex_image_ep913.mp4",
+  "clip_range": [
+   0,
+   199
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.54,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.02,
+    "exposure_frac": 0.04,
+    "sharp_vs_cam": 0.09,
+    "freeze_frames": 0,
+    "why": [
+     "whole_blur"
+    ]
+   }
+  },
+  "segments": [],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep1034",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 1034,
+  "img": "img/mutex_image_ep1034.jpg",
+  "clip": "clip/mutex_image_ep1034.mp4",
+  "clip_range": [
+   0,
+   203
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.65,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.034,
+    "sharp_vs_cam": 0.04,
+    "freeze_frames": 0,
+    "why": [
+     "whole_blur"
+    ]
+   }
+  },
+  "segments": [],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep1147",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 1147,
+  "img": "img/mutex_image_ep1147.jpg",
+  "clip": "clip/mutex_image_ep1147.mp4",
+  "clip_range": [
+   0,
+   120
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 1.29,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.083,
+    "sharp_vs_cam": 0.04,
+    "freeze_frames": 0,
+    "why": [
+     "whole_blur"
+    ]
+   }
+  },
+  "segments": [],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep1160",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 1160,
+  "img": "img/mutex_image_ep1160.jpg",
+  "clip": "clip/mutex_image_ep1160.mp4",
+  "clip_range": [
+   133,
+   176
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.68,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.319,
+    "exposure_frac": 0.025,
+    "sharp_vs_cam": 2.4,
+    "freeze_frames": 0,
+    "why": [
+     "blur"
+    ]
+   }
+  },
+  "segments": [
+   [
+    153,
+    156,
+    "blur:wrist_image"
+   ],
+   [
+    280,
+    414,
+    "blur:wrist_image"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep1347",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 1347,
+  "img": "img/mutex_image_ep1347.jpg",
+  "clip": "clip/mutex_image_ep1347.mp4",
+  "clip_range": [
+   0,
+   148
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 1.29,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.061,
+    "sharp_vs_cam": 0.04,
+    "freeze_frames": 0,
+    "why": [
+     "whole_blur"
+    ]
+   }
+  },
+  "segments": [],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep1406",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 1406,
+  "img": "img/mutex_image_ep1406.jpg",
+  "clip": "clip/mutex_image_ep1406.mp4",
+  "clip_range": [
+   43,
+   146
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.73,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.327,
+    "exposure_frac": 0.045,
+    "sharp_vs_cam": 0.35,
+    "freeze_frames": 0,
+    "why": [
+     "blur"
+    ]
+   }
+  },
+  "segments": [
+   [
+    63,
+    126,
+    "blur:wrist_image"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "mutex_image_ep1449",
+  "dataset": "lerobot__utaustin_mutex",
+  "op": "image",
+  "episode": 1449,
+  "img": "img/mutex_image_ep1449.jpg",
+  "clip": "clip/mutex_image_ep1449.mp4",
+  "clip_range": [
+   259,
+   301
+  ],
+  "info": {
+   "image": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.73,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image": {
+    "blur_frac": 0.312,
+    "exposure_frac": 0.017,
+    "sharp_vs_cam": 2.16,
+    "freeze_frames": 0,
+    "why": [
+     "blur"
+    ]
+   }
+  },
+  "segments": [
+   [
+    279,
+    281,
+    "blur:wrist_image"
+   ],
+   [
+    282,
+    409,
+    "blur:wrist_image"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ }
+]

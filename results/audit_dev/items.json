@@ -1,0 +1,2243 @@
+[
+ {
+  "id": "droid_static_ep11",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 11,
+  "img": "img/droid_static_ep11.jpg",
+  "clip": "clip/droid_static_ep11.mp4",
+  "clip_range": [
+   0,
+   34
+  ],
+  "info": {
+   "idle_seconds": 1.27,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    19,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep17",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 17,
+  "img": "img/droid_static_ep17.jpg",
+  "clip": "clip/droid_static_ep17.mp4",
+  "clip_range": [
+   0,
+   38
+  ],
+  "info": {
+   "idle_seconds": 1.53,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    23,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep20",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 20,
+  "img": "img/droid_static_ep20.jpg",
+  "clip": "clip/droid_static_ep20.mp4",
+  "clip_range": [
+   0,
+   30
+  ],
+  "info": {
+   "idle_seconds": 1.0,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    15,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep27",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 27,
+  "img": "img/droid_static_ep27.jpg",
+  "clip": "clip/droid_static_ep27.mp4",
+  "clip_range": [
+   0,
+   60
+  ],
+  "info": {
+   "idle_seconds": 3.0,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    45,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep30",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 30,
+  "img": "img/droid_static_ep30.jpg",
+  "clip": "clip/droid_static_ep30.mp4",
+  "clip_range": [
+   322,
+   361
+  ],
+  "info": {
+   "idle_seconds": 1.6,
+   "segments": 1
+  },
+  "segments": [
+   [
+    337,
+    361,
+    "idle_end"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep31",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 31,
+  "img": "img/droid_static_ep31.jpg",
+  "clip": "clip/droid_static_ep31.mp4",
+  "clip_range": [
+   161,
+   198
+  ],
+  "info": {
+   "idle_seconds": 1.47,
+   "segments": 1
+  },
+  "segments": [
+   [
+    176,
+    198,
+    "idle_end"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep39",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 39,
+  "img": "img/droid_static_ep39.jpg",
+  "clip": "clip/droid_static_ep39.mp4",
+  "clip_range": [
+   0,
+   35
+  ],
+  "info": {
+   "idle_seconds": 1.33,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    20,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep44",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 44,
+  "img": "img/droid_static_ep44.jpg",
+  "clip": "clip/droid_static_ep44.mp4",
+  "clip_range": [
+   0,
+   38
+  ],
+  "info": {
+   "idle_seconds": 1.53,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    23,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep45",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 45,
+  "img": "img/droid_static_ep45.jpg",
+  "clip": "clip/droid_static_ep45.mp4",
+  "clip_range": [
+   0,
+   43
+  ],
+  "info": {
+   "idle_seconds": 1.87,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    28,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep52",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 52,
+  "img": "img/droid_static_ep52.jpg",
+  "clip": "clip/droid_static_ep52.mp4",
+  "clip_range": [
+   0,
+   30
+  ],
+  "info": {
+   "idle_seconds": 1.0,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    15,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep64",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 64,
+  "img": "img/droid_static_ep64.jpg",
+  "clip": "clip/droid_static_ep64.mp4",
+  "clip_range": [
+   0,
+   59
+  ],
+  "info": {
+   "idle_seconds": 2.93,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    44,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep65",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 65,
+  "img": "img/droid_static_ep65.jpg",
+  "clip": "clip/droid_static_ep65.mp4",
+  "clip_range": [
+   0,
+   37
+  ],
+  "info": {
+   "idle_seconds": 1.47,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    22,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep67",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 67,
+  "img": "img/droid_static_ep67.jpg",
+  "clip": "clip/droid_static_ep67.mp4",
+  "clip_range": [
+   0,
+   43
+  ],
+  "info": {
+   "idle_seconds": 1.87,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    28,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep74",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 74,
+  "img": "img/droid_static_ep74.jpg",
+  "clip": "clip/droid_static_ep74.mp4",
+  "clip_range": [
+   0,
+   36
+  ],
+  "info": {
+   "idle_seconds": 1.4,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    21,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep81",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 81,
+  "img": "img/droid_static_ep81.jpg",
+  "clip": "clip/droid_static_ep81.mp4",
+  "clip_range": [
+   0,
+   38
+  ],
+  "info": {
+   "idle_seconds": 2.8,
+   "segments": 2
+  },
+  "segments": [
+   [
+    2,
+    23,
+    "idle_middle"
+   ],
+   [
+    283,
+    304,
+    "idle_end"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep82",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 82,
+  "img": "img/droid_static_ep82.jpg",
+  "clip": "clip/droid_static_ep82.mp4",
+  "clip_range": [
+   362,
+   392
+  ],
+  "info": {
+   "idle_seconds": 1.0,
+   "segments": 1
+  },
+  "segments": [
+   [
+    377,
+    392,
+    "idle_end"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep84",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 84,
+  "img": "img/droid_static_ep84.jpg",
+  "clip": "clip/droid_static_ep84.mp4",
+  "clip_range": [
+   0,
+   63
+  ],
+  "info": {
+   "idle_seconds": 6.33,
+   "segments": 3
+  },
+  "segments": [
+   [
+    0,
+    48,
+    "idle_start"
+   ],
+   [
+    65,
+    80,
+    "idle_middle"
+   ],
+   [
+    101,
+    133,
+    "idle_middle"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep88",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 88,
+  "img": "img/droid_static_ep88.jpg",
+  "clip": "clip/droid_static_ep88.mp4",
+  "clip_range": [
+   0,
+   31
+  ],
+  "info": {
+   "idle_seconds": 1.07,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    16,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep93",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 93,
+  "img": "img/droid_static_ep93.jpg",
+  "clip": "clip/droid_static_ep93.mp4",
+  "clip_range": [
+   164,
+   210
+  ],
+  "info": {
+   "idle_seconds": 2.07,
+   "segments": 1
+  },
+  "segments": [
+   [
+    179,
+    210,
+    "idle_end"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_static_ep99",
+  "dataset": "lerobot__droid_100",
+  "op": "static",
+  "episode": 99,
+  "img": "img/droid_static_ep99.jpg",
+  "clip": "clip/droid_static_ep99.mp4",
+  "clip_range": [
+   0,
+   41
+  ],
+  "info": {
+   "idle_seconds": 1.73,
+   "segments": 1
+  },
+  "segments": [
+   [
+    0,
+    26,
+    "idle_start"
+   ]
+  ],
+  "question": "算子说：红框区间机器人静止（开头/结尾 ≥1s，中间 ≥2s）。对比第一张和最后一张红框帧：确实没动（含开头等待、结尾停住）→ 真问题；机械臂位置/视角有明显变化或夹爪在开合 → 误报。"
+ },
+ {
+  "id": "droid_spike_ep2",
+  "dataset": "lerobot__droid_100",
+  "op": "spike",
+  "episode": 2,
+  "img": "img/droid_spike_ep2.jpg",
+  "clip": "clip/droid_spike_ep2.mp4",
+  "clip_range": [
+   12,
+   43
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 3.2
+  },
+  "segments": [
+   [
+    27,
+    28,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "droid_spike_ep10",
+  "dataset": "lerobot__droid_100",
+  "op": "spike",
+  "episode": 10,
+  "img": "img/droid_spike_ep10.jpg",
+  "clip": "clip/droid_spike_ep10.mp4",
+  "clip_range": [
+   30,
+   61
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 3.1
+  },
+  "segments": [
+   [
+    45,
+    46,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "droid_spike_ep15",
+  "dataset": "lerobot__droid_100",
+  "op": "spike",
+  "episode": 15,
+  "img": "img/droid_spike_ep15.jpg",
+  "clip": "clip/droid_spike_ep15.mp4",
+  "clip_range": [
+   6,
+   37
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 3.3
+  },
+  "segments": [
+   [
+    21,
+    22,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "droid_spike_ep18",
+  "dataset": "lerobot__droid_100",
+  "op": "spike",
+  "episode": 18,
+  "img": "img/droid_spike_ep18.jpg",
+  "clip": "clip/droid_spike_ep18.mp4",
+  "clip_range": [
+   6,
+   37
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 4.7
+  },
+  "segments": [
+   [
+    21,
+    22,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "droid_spike_ep32",
+  "dataset": "lerobot__droid_100",
+  "op": "spike",
+  "episode": 32,
+  "img": "img/droid_spike_ep32.jpg",
+  "clip": "clip/droid_spike_ep32.mp4",
+  "clip_range": [
+   63,
+   94
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 3.8
+  },
+  "segments": [
+   [
+    78,
+    79,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "droid_spike_ep52",
+  "dataset": "lerobot__droid_100",
+  "op": "spike",
+  "episode": 52,
+  "img": "img/droid_spike_ep52.jpg",
+  "clip": "clip/droid_spike_ep52.mp4",
+  "clip_range": [
+   246,
+   277
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 3.4
+  },
+  "segments": [
+   [
+    261,
+    262,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "droid_spike_ep57",
+  "dataset": "lerobot__droid_100",
+  "op": "spike",
+  "episode": 57,
+  "img": "img/droid_spike_ep57.jpg",
+  "clip": "clip/droid_spike_ep57.mp4",
+  "clip_range": [
+   0,
+   31
+  ],
+  "info": {
+   "spike_frames": 3,
+   "max_z_p99": 7.1
+  },
+  "segments": [
+   [
+    15,
+    16,
+    "spike"
+   ],
+   [
+    32,
+    33,
+    "spike"
+   ],
+   [
+    83,
+    84,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "droid_spike_ep62",
+  "dataset": "lerobot__droid_100",
+  "op": "spike",
+  "episode": 62,
+  "img": "img/droid_spike_ep62.jpg",
+  "clip": "clip/droid_spike_ep62.mp4",
+  "clip_range": [
+   467,
+   498
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 4.2
+  },
+  "segments": [
+   [
+    482,
+    483,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "droid_spike_ep64",
+  "dataset": "lerobot__droid_100",
+  "op": "spike",
+  "episode": 64,
+  "img": "img/droid_spike_ep64.jpg",
+  "clip": "clip/droid_spike_ep64.mp4",
+  "clip_range": [
+   250,
+   281
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 3.9
+  },
+  "segments": [
+   [
+    265,
+    266,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "droid_spike_ep69",
+  "dataset": "lerobot__droid_100",
+  "op": "spike",
+  "episode": 69,
+  "img": "img/droid_spike_ep69.jpg",
+  "clip": "clip/droid_spike_ep69.mp4",
+  "clip_range": [
+   380,
+   401
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 5.9
+  },
+  "segments": [
+   [
+    395,
+    396,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "droid_spike_ep90",
+  "dataset": "lerobot__droid_100",
+  "op": "spike",
+  "episode": 90,
+  "img": "img/droid_spike_ep90.jpg",
+  "clip": "clip/droid_spike_ep90.mp4",
+  "clip_range": [
+   486,
+   517
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 5.5
+  },
+  "segments": [
+   [
+    501,
+    502,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "droid_spike_ep92",
+  "dataset": "lerobot__droid_100",
+  "op": "spike",
+  "episode": 92,
+  "img": "img/droid_spike_ep92.jpg",
+  "clip": "clip/droid_spike_ep92.mp4",
+  "clip_range": [
+   104,
+   125
+  ],
+  "info": {
+   "spike_frames": 1,
+   "max_z_p99": 3.1
+  },
+  "segments": [
+   [
+    119,
+    120,
+    "spike"
+   ]
+  ],
+  "question": "算子说：红色那一帧动作有孤立尖峰。看右侧放大图：只有 1 帧突兀跳变、前后正常 → 真问题；是正常的启动/停止边沿（如松手后动作降到 0）→ 误报。"
+ },
+ {
+  "id": "droid_gripper_ep10",
+  "dataset": "lerobot__droid_100",
+  "op": "gripper",
+  "episode": 10,
+  "img": "img/droid_gripper_ep10.jpg",
+  "clip": "clip/droid_gripper_ep10.mp4",
+  "clip_range": [
+   111,
+   156
+  ],
+  "info": {
+   "toggles": 4,
+   "max_toggles_in_window": 3
+  },
+  "segments": [
+   [
+    126,
+    141,
+    "chatter"
+   ]
+  ],
+  "question": "算子说：夹爪指令 1 秒内反复开合。确实来回抖动 → 真问题；只是一次正常的抓或放 → 误报。"
+ },
+ {
+  "id": "droid_gripper_ep58",
+  "dataset": "lerobot__droid_100",
+  "op": "gripper",
+  "episode": 58,
+  "img": "img/droid_gripper_ep58.jpg",
+  "clip": "clip/droid_gripper_ep58.mp4",
+  "clip_range": [
+   75,
+   120
+  ],
+  "info": {
+   "toggles": 6,
+   "max_toggles_in_window": 3
+  },
+  "segments": [
+   [
+    90,
+    105,
+    "chatter"
+   ]
+  ],
+  "question": "算子说：夹爪指令 1 秒内反复开合。确实来回抖动 → 真问题；只是一次正常的抓或放 → 误报。"
+ },
+ {
+  "id": "droid_consistency_ep15",
+  "dataset": "lerobot__droid_100",
+  "op": "consistency",
+  "episode": 15,
+  "img": "img/droid_consistency_ep15.jpg",
+  "clip": "clip/droid_consistency_ep15.mp4",
+  "clip_range": [
+   0,
+   231
+  ],
+  "info": {
+   "residual": 1.572,
+   "robust_z": 6.9,
+   "dataset_lag": 2,
+   "episode_best_lag": 1,
+   "lag_shift": false,
+   "lag_testable": true
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "droid_consistency_ep54",
+  "dataset": "lerobot__droid_100",
+  "op": "consistency",
+  "episode": 54,
+  "img": "img/droid_consistency_ep54.jpg",
+  "clip": "clip/droid_consistency_ep54.mp4",
+  "clip_range": [
+   0,
+   126
+  ],
+  "info": {
+   "residual": 1.27,
+   "robust_z": 5.0,
+   "dataset_lag": 2,
+   "episode_best_lag": 3,
+   "lag_shift": false,
+   "lag_testable": true
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "droid_consistency_ep61",
+  "dataset": "lerobot__droid_100",
+  "op": "consistency",
+  "episode": 61,
+  "img": "img/droid_consistency_ep61.jpg",
+  "clip": "clip/droid_consistency_ep61.mp4",
+  "clip_range": [
+   0,
+   50
+  ],
+  "info": {
+   "residual": 1.195,
+   "robust_z": 4.5,
+   "dataset_lag": 2,
+   "episode_best_lag": -8,
+   "lag_shift": true,
+   "lag_testable": true
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "droid_sync_ep54",
+  "dataset": "lerobot__droid_100",
+  "op": "sync",
+  "episode": 54,
+  "img": "img/droid_sync_ep54.jpg",
+  "clip": "clip/droid_sync_ep54.mp4",
+  "clip_range": [
+   0,
+   126
+  ],
+  "info": {
+   "exterior_image_1_left": {
+    "lag": 3,
+    "corr": 0.33
+   },
+   "exterior_image_2_left": {
+    "lag": 1,
+    "corr": 0.17
+   },
+   "wrist_image_left": {
+    "lag": 0,
+    "corr": 0.5
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "droid_sync_ep55",
+  "dataset": "lerobot__droid_100",
+  "op": "sync",
+  "episode": 55,
+  "img": "img/droid_sync_ep55.jpg",
+  "clip": "clip/droid_sync_ep55.mp4",
+  "clip_range": [
+   0,
+   205
+  ],
+  "info": {
+   "exterior_image_1_left": {
+    "lag": -1,
+    "corr": 0.28
+   },
+   "exterior_image_2_left": {
+    "lag": 1,
+    "corr": 0.41
+   },
+   "wrist_image_left": {
+    "lag": 0,
+    "corr": 0.5
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "droid_sync_ep85",
+  "dataset": "lerobot__droid_100",
+  "op": "sync",
+  "episode": 85,
+  "img": "img/droid_sync_ep85.jpg",
+  "clip": "clip/droid_sync_ep85.mp4",
+  "clip_range": [
+   0,
+   130
+  ],
+  "info": {
+   "exterior_image_1_left": {
+    "lag": 1,
+    "corr": 0.34
+   },
+   "exterior_image_2_left": {
+    "lag": 2,
+    "corr": 0.29
+   },
+   "wrist_image_left": {
+    "lag": 0,
+    "corr": 0.63
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "droid_image_ep10",
+  "dataset": "lerobot__droid_100",
+  "op": "image",
+  "episode": 10,
+  "img": "img/droid_image_ep10.jpg",
+  "clip": "clip/droid_image_ep10.mp4",
+  "clip_range": [
+   0,
+   42
+  ],
+  "info": {
+   "exterior_image_1_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.86,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "exterior_image_2_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 1.94,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.807,
+    "sharp_vs_cam": 5.34,
+    "freeze_frames": 0,
+    "why": [
+     "exposure"
+    ]
+   }
+  },
+  "segments": [
+   [
+    0,
+    27,
+    "exposure:wrist_image_left"
+   ],
+   [
+    96,
+    357,
+    "exposure:wrist_image_left"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "droid_image_ep13",
+  "dataset": "lerobot__droid_100",
+  "op": "image",
+  "episode": 13,
+  "img": "img/droid_image_ep13.jpg",
+  "clip": "clip/droid_image_ep13.mp4",
+  "clip_range": [
+   75,
+   195
+  ],
+  "info": {
+   "exterior_image_1_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 1.4,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "exterior_image_2_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 1.8,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.459,
+    "sharp_vs_cam": 0.84,
+    "freeze_frames": 0,
+    "why": [
+     "exposure"
+    ]
+   }
+  },
+  "segments": [
+   [
+    90,
+    180,
+    "exposure:wrist_image_left"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "droid_image_ep20",
+  "dataset": "lerobot__droid_100",
+  "op": "image",
+  "episode": 20,
+  "img": "img/droid_image_ep20.jpg",
+  "clip": "clip/droid_image_ep20.mp4",
+  "clip_range": [
+   0,
+   95
+  ],
+  "info": {
+   "exterior_image_1_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.79,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "exterior_image_2_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.74,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.529,
+    "sharp_vs_cam": 0.47,
+    "freeze_frames": 0,
+    "why": [
+     "exposure"
+    ]
+   }
+  },
+  "segments": [
+   [
+    0,
+    80,
+    "exposure:wrist_image_left"
+   ],
+   [
+    94,
+    99,
+    "exposure:wrist_image_left"
+   ],
+   [
+    177,
+    189,
+    "exposure:wrist_image_left"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "droid_image_ep24",
+  "dataset": "lerobot__droid_100",
+  "op": "image",
+  "episode": 24,
+  "img": "img/droid_image_ep24.jpg",
+  "clip": "clip/droid_image_ep24.mp4",
+  "clip_range": [
+   116,
+   199
+  ],
+  "info": {
+   "exterior_image_1_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 1.23,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "exterior_image_2_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 1.22,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image_left": {
+    "blur_frac": 0.092,
+    "exposure_frac": 0.239,
+    "sharp_vs_cam": 2.36,
+    "freeze_frames": 0,
+    "why": [
+     "exposure"
+    ]
+   }
+  },
+  "segments": [
+   [
+    131,
+    184,
+    "exposure:wrist_image_left"
+   ],
+   [
+    308,
+    345,
+    "exposure:wrist_image_left"
+   ],
+   [
+    486,
+    529,
+    "exposure:wrist_image_left"
+   ],
+   [
+    632,
+    678,
+    "exposure:wrist_image_left"
+   ],
+   [
+    828,
+    861,
+    "exposure:wrist_image_left"
+   ],
+   [
+    979,
+    1022,
+    "exposure:wrist_image_left"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "droid_image_ep50",
+  "dataset": "lerobot__droid_100",
+  "op": "image",
+  "episode": 50,
+  "img": "img/droid_image_ep50.jpg",
+  "clip": "clip/droid_image_ep50.mp4",
+  "clip_range": [
+   0,
+   42
+  ],
+  "info": {
+   "exterior_image_1_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 1.62,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "exterior_image_2_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 1.67,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image_left": {
+    "blur_frac": 0.005,
+    "exposure_frac": 0.341,
+    "sharp_vs_cam": 0.89,
+    "freeze_frames": 0,
+    "why": [
+     "exposure"
+    ]
+   }
+  },
+  "segments": [
+   [
+    0,
+    27,
+    "exposure:wrist_image_left"
+   ],
+   [
+    169,
+    204,
+    "exposure:wrist_image_left"
+   ],
+   [
+    320,
+    336,
+    "exposure:wrist_image_left"
+   ],
+   [
+    460,
+    513,
+    "exposure:wrist_image_left"
+   ],
+   [
+    555,
+    566,
+    "exposure:wrist_image_left"
+   ],
+   [
+    736,
+    752,
+    "exposure:wrist_image_left"
+   ],
+   [
+    760,
+    788,
+    "exposure:wrist_image_left"
+   ],
+   [
+    830,
+    832,
+    "exposure:wrist_image_left"
+   ],
+   [
+    847,
+    890,
+    "exposure:wrist_image_left"
+   ],
+   [
+    924,
+    933,
+    "exposure:wrist_image_left"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "droid_image_ep53",
+  "dataset": "lerobot__droid_100",
+  "op": "image",
+  "episode": 53,
+  "img": "img/droid_image_ep53.jpg",
+  "clip": "clip/droid_image_ep53.mp4",
+  "clip_range": [
+   0,
+   388
+  ],
+  "info": {
+   "exterior_image_1_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.072,
+    "sharp_vs_cam": 0.72,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "exterior_image_2_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 1.74,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 1.0,
+    "sharp_vs_cam": 2.5,
+    "freeze_frames": 0,
+    "why": [
+     "exposure"
+    ]
+   }
+  },
+  "segments": [
+   [
+    0,
+    388,
+    "exposure:wrist_image_left"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "droid_image_ep56",
+  "dataset": "lerobot__droid_100",
+  "op": "image",
+  "episode": 56,
+  "img": "img/droid_image_ep56.jpg",
+  "clip": "clip/droid_image_ep56.mp4",
+  "clip_range": [
+   71,
+   116
+  ],
+  "info": {
+   "exterior_image_1_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.78,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "exterior_image_2_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 1.1,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image_left": {
+    "blur_frac": 0.103,
+    "exposure_frac": 0.57,
+    "sharp_vs_cam": 1.01,
+    "freeze_frames": 0,
+    "why": [
+     "exposure"
+    ]
+   }
+  },
+  "segments": [
+   [
+    86,
+    101,
+    "exposure:wrist_image_left"
+   ],
+   [
+    146,
+    247,
+    "exposure:wrist_image_left"
+   ],
+   [
+    323,
+    332,
+    "exposure:wrist_image_left"
+   ],
+   [
+    333,
+    389,
+    "exposure:wrist_image_left"
+   ],
+   [
+    440,
+    602,
+    "exposure:wrist_image_left"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "droid_image_ep57",
+  "dataset": "lerobot__droid_100",
+  "op": "image",
+  "episode": 57,
+  "img": "img/droid_image_ep57.jpg",
+  "clip": "clip/droid_image_ep57.mp4",
+  "clip_range": [
+   203,
+   304
+  ],
+  "info": {
+   "exterior_image_1_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.88,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "exterior_image_2_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 1.13,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.28,
+    "sharp_vs_cam": 3.87,
+    "freeze_frames": 0,
+    "why": [
+     "exposure"
+    ]
+   }
+  },
+  "segments": [
+   [
+    218,
+    303,
+    "exposure:wrist_image_left"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "droid_image_ep65",
+  "dataset": "lerobot__droid_100",
+  "op": "image",
+  "episode": 65,
+  "img": "img/droid_image_ep65.jpg",
+  "clip": "clip/droid_image_ep65.mp4",
+  "clip_range": [
+   64,
+   116
+  ],
+  "info": {
+   "exterior_image_1_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 1.4,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "exterior_image_2_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.87,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.28,
+    "sharp_vs_cam": 2.92,
+    "freeze_frames": 0,
+    "why": [
+     "exposure"
+    ]
+   }
+  },
+  "segments": [
+   [
+    79,
+    101,
+    "exposure:wrist_image_left"
+   ],
+   [
+    144,
+    146,
+    "exposure:wrist_image_left"
+   ],
+   [
+    158,
+    162,
+    "exposure:wrist_image_left"
+   ],
+   [
+    164,
+    192,
+    "exposure:wrist_image_left"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "droid_image_ep88",
+  "dataset": "lerobot__droid_100",
+  "op": "image",
+  "episode": 88,
+  "img": "img/droid_image_ep88.jpg",
+  "clip": "clip/droid_image_ep88.mp4",
+  "clip_range": [
+   0,
+   17
+  ],
+  "info": {
+   "exterior_image_1_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.591,
+    "sharp_vs_cam": 1.21,
+    "freeze_frames": 0,
+    "why": [
+     "exposure"
+    ]
+   },
+   "exterior_image_2_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.0,
+    "sharp_vs_cam": 0.48,
+    "freeze_frames": 0,
+    "why": []
+   },
+   "wrist_image_left": {
+    "blur_frac": 0.0,
+    "exposure_frac": 0.921,
+    "sharp_vs_cam": 0.86,
+    "freeze_frames": 0,
+    "why": [
+     "exposure"
+    ]
+   }
+  },
+  "segments": [
+   [
+    0,
+    2,
+    "exposure:exterior_image_1_left"
+   ],
+   [
+    6,
+    10,
+    "exposure:exterior_image_1_left"
+   ],
+   [
+    22,
+    28,
+    "exposure:exterior_image_1_left"
+   ],
+   [
+    50,
+    93,
+    "exposure:exterior_image_1_left"
+   ],
+   [
+    106,
+    125,
+    "exposure:exterior_image_1_left"
+   ],
+   [
+    0,
+    94,
+    "exposure:wrist_image_left"
+   ],
+   [
+    104,
+    127,
+    "exposure:wrist_image_left"
+   ]
+  ],
+  "question": "算子说：红框帧有模糊/曝光异常/画面冻结。画面确实糊、过暗过曝到影响看清内容、或卡住 → 真问题；画面正常、只是夹爪手指/阴影让暗部占比偏大 → 误报。"
+ },
+ {
+  "id": "cable_consistency_ep37",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "consistency",
+  "episode": 37,
+  "img": "img/cable_consistency_ep37.jpg",
+  "clip": "clip/cable_consistency_ep37.mp4",
+  "clip_range": [
+   0,
+   20
+  ],
+  "info": {
+   "residual": 1.532,
+   "robust_z": 5.5,
+   "dataset_lag": 0,
+   "episode_best_lag": -5,
+   "lag_shift": false,
+   "lag_testable": false
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "cable_consistency_ep72",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "consistency",
+  "episode": 72,
+  "img": "img/cable_consistency_ep72.jpg",
+  "clip": "clip/cable_consistency_ep72.mp4",
+  "clip_range": [
+   0,
+   31
+  ],
+  "info": {
+   "residual": 0.899,
+   "robust_z": 1.7,
+   "dataset_lag": 0,
+   "episode_best_lag": 5,
+   "lag_shift": true,
+   "lag_testable": true
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "cable_consistency_ep165",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "consistency",
+  "episode": 165,
+  "img": "img/cable_consistency_ep165.jpg",
+  "clip": "clip/cable_consistency_ep165.mp4",
+  "clip_range": [
+   0,
+   33
+  ],
+  "info": {
+   "residual": 0.859,
+   "robust_z": 1.5,
+   "dataset_lag": 0,
+   "episode_best_lag": 5,
+   "lag_shift": true,
+   "lag_testable": true
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "cable_consistency_ep269",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "consistency",
+  "episode": 269,
+  "img": "img/cable_consistency_ep269.jpg",
+  "clip": "clip/cable_consistency_ep269.mp4",
+  "clip_range": [
+   0,
+   40
+  ],
+  "info": {
+   "residual": 0.662,
+   "robust_z": 0.3,
+   "dataset_lag": 0,
+   "episode_best_lag": 5,
+   "lag_shift": true,
+   "lag_testable": true
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "cable_consistency_ep333",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "consistency",
+  "episode": 333,
+  "img": "img/cable_consistency_ep333.jpg",
+  "clip": "clip/cable_consistency_ep333.mp4",
+  "clip_range": [
+   0,
+   54
+  ],
+  "info": {
+   "residual": 1.139,
+   "robust_z": 3.1,
+   "dataset_lag": 0,
+   "episode_best_lag": 5,
+   "lag_shift": true,
+   "lag_testable": true
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "cable_consistency_ep418",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "consistency",
+  "episode": 418,
+  "img": "img/cable_consistency_ep418.jpg",
+  "clip": "clip/cable_consistency_ep418.mp4",
+  "clip_range": [
+   0,
+   36
+  ],
+  "info": {
+   "residual": 0.624,
+   "robust_z": 0.1,
+   "dataset_lag": 0,
+   "episode_best_lag": 5,
+   "lag_shift": true,
+   "lag_testable": true
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "cable_consistency_ep624",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "consistency",
+  "episode": 624,
+  "img": "img/cable_consistency_ep624.jpg",
+  "clip": "clip/cable_consistency_ep624.mp4",
+  "clip_range": [
+   0,
+   31
+  ],
+  "info": {
+   "residual": 0.658,
+   "robust_z": 0.3,
+   "dataset_lag": 0,
+   "episode_best_lag": 5,
+   "lag_shift": true,
+   "lag_testable": true
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "cable_consistency_ep699",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "consistency",
+  "episode": 699,
+  "img": "img/cable_consistency_ep699.jpg",
+  "clip": "clip/cable_consistency_ep699.mp4",
+  "clip_range": [
+   0,
+   41
+  ],
+  "info": {
+   "residual": 0.855,
+   "robust_z": 1.4,
+   "dataset_lag": 0,
+   "episode_best_lag": 5,
+   "lag_shift": true,
+   "lag_testable": true
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "cable_consistency_ep885",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "consistency",
+  "episode": 885,
+  "img": "img/cable_consistency_ep885.jpg",
+  "clip": "clip/cable_consistency_ep885.mp4",
+  "clip_range": [
+   0,
+   40
+  ],
+  "info": {
+   "residual": 0.591,
+   "robust_z": -0.1,
+   "dataset_lag": 0,
+   "episode_best_lag": 5,
+   "lag_shift": true,
+   "lag_testable": true
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "cable_consistency_ep1175",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "consistency",
+  "episode": 1175,
+  "img": "img/cable_consistency_ep1175.jpg",
+  "clip": "clip/cable_consistency_ep1175.mp4",
+  "clip_range": [
+   0,
+   51
+  ],
+  "info": {
+   "residual": 0.563,
+   "robust_z": -0.3,
+   "dataset_lag": 0,
+   "episode_best_lag": 5,
+   "lag_shift": true,
+   "lag_testable": true
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "cable_consistency_ep1435",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "consistency",
+  "episode": 1435,
+  "img": "img/cable_consistency_ep1435.jpg",
+  "clip": "clip/cable_consistency_ep1435.mp4",
+  "clip_range": [
+   0,
+   32
+  ],
+  "info": {
+   "residual": 0.605,
+   "robust_z": -0.0,
+   "dataset_lag": 0,
+   "episode_best_lag": 3,
+   "lag_shift": true,
+   "lag_testable": true
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "cable_consistency_ep1488",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "consistency",
+  "episode": 1488,
+  "img": "img/cable_consistency_ep1488.jpg",
+  "clip": "clip/cable_consistency_ep1488.mp4",
+  "clip_range": [
+   0,
+   71
+  ],
+  "info": {
+   "residual": 1.004,
+   "robust_z": 2.3,
+   "dataset_lag": 0,
+   "episode_best_lag": 5,
+   "lag_shift": true,
+   "lag_testable": true
+  },
+  "segments": [],
+  "question": "算子说：这条的动作和状态变化对不上。实线（实际）和虚线（动作预测）明显系统性错开或某段完全不跟随 → 真问题；大体一致 → 误报；看不清 → 不确定。"
+ },
+ {
+  "id": "cable_sync_ep85",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "sync",
+  "episode": 85,
+  "img": "img/cable_sync_ep85.jpg",
+  "clip": "clip/cable_sync_ep85.mp4",
+  "clip_range": [
+   0,
+   43
+  ],
+  "info": {
+   "top_image": {
+    "lag": -1,
+    "corr": 0.31
+   },
+   "wrist225_image": {
+    "lag": -1,
+    "corr": 0.42
+   },
+   "wrist45_image": {
+    "lag": -1,
+    "corr": 0.5
+   },
+   "image": {
+    "lag": 3,
+    "corr": 0.46
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "cable_sync_ep106",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "sync",
+  "episode": 106,
+  "img": "img/cable_sync_ep106.jpg",
+  "clip": "clip/cable_sync_ep106.mp4",
+  "clip_range": [
+   0,
+   32
+  ],
+  "info": {
+   "top_image": {
+    "lag": 2,
+    "corr": 0.47
+   },
+   "wrist225_image": {
+    "lag": 0,
+    "corr": 0.51
+   },
+   "wrist45_image": {
+    "lag": 0,
+    "corr": 0.53
+   },
+   "image": {
+    "lag": -1,
+    "corr": 0.35
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "cable_sync_ep648",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "sync",
+  "episode": 648,
+  "img": "img/cable_sync_ep648.jpg",
+  "clip": "clip/cable_sync_ep648.mp4",
+  "clip_range": [
+   0,
+   33
+  ],
+  "info": {
+   "top_image": {
+    "lag": 3,
+    "corr": 0.33
+   },
+   "wrist225_image": {
+    "lag": 0,
+    "corr": 0.57
+   },
+   "wrist45_image": {
+    "lag": 0,
+    "corr": 0.49
+   },
+   "image": {
+    "lag": -1,
+    "corr": 0.28
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "cable_sync_ep683",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "sync",
+  "episode": 683,
+  "img": "img/cable_sync_ep683.jpg",
+  "clip": "clip/cable_sync_ep683.mp4",
+  "clip_range": [
+   0,
+   32
+  ],
+  "info": {
+   "top_image": {
+    "lag": -2,
+    "corr": 0.49
+   },
+   "wrist225_image": {
+    "lag": -1,
+    "corr": 0.41
+   },
+   "wrist45_image": {
+    "lag": 0,
+    "corr": 0.75
+   },
+   "image": {
+    "lag": 0,
+    "corr": 0.41
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "cable_sync_ep831",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "sync",
+  "episode": 831,
+  "img": "img/cable_sync_ep831.jpg",
+  "clip": "clip/cable_sync_ep831.mp4",
+  "clip_range": [
+   0,
+   32
+  ],
+  "info": {
+   "top_image": {
+    "lag": -4,
+    "corr": 0.36
+   },
+   "wrist225_image": {
+    "lag": 0,
+    "corr": 0.5
+   },
+   "wrist45_image": {
+    "lag": 0,
+    "corr": 0.47
+   },
+   "image": {
+    "lag": 0,
+    "corr": 0.32
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "cable_sync_ep1129",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "sync",
+  "episode": 1129,
+  "img": "img/cable_sync_ep1129.jpg",
+  "clip": "clip/cable_sync_ep1129.mp4",
+  "clip_range": [
+   0,
+   46
+  ],
+  "info": {
+   "top_image": {
+    "lag": -1,
+    "corr": 0.41
+   },
+   "wrist225_image": {
+    "lag": 0,
+    "corr": 0.32
+   },
+   "wrist45_image": {
+    "lag": 3,
+    "corr": 0.34
+   },
+   "image": {
+    "lag": -1,
+    "corr": 0.4
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "cable_sync_ep1165",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "sync",
+  "episode": 1165,
+  "img": "img/cable_sync_ep1165.jpg",
+  "clip": "clip/cable_sync_ep1165.mp4",
+  "clip_range": [
+   0,
+   43
+  ],
+  "info": {
+   "top_image": {
+    "lag": -4,
+    "corr": 0.31
+   },
+   "wrist225_image": {
+    "lag": -1,
+    "corr": 0.32
+   },
+   "wrist45_image": {
+    "lag": 0,
+    "corr": 0.32
+   },
+   "image": {
+    "lag": -3,
+    "corr": 0.21
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "cable_sync_ep1234",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "sync",
+  "episode": 1234,
+  "img": "img/cable_sync_ep1234.jpg",
+  "clip": "clip/cable_sync_ep1234.mp4",
+  "clip_range": [
+   0,
+   43
+  ],
+  "info": {
+   "top_image": {
+    "lag": -2,
+    "corr": 0.36
+   },
+   "wrist225_image": {
+    "lag": 0,
+    "corr": 0.62
+   },
+   "wrist45_image": {
+    "lag": 0,
+    "corr": 0.59
+   },
+   "image": {
+    "lag": 0,
+    "corr": 0.46
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "cable_sync_ep1282",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "sync",
+  "episode": 1282,
+  "img": "img/cable_sync_ep1282.jpg",
+  "clip": "clip/cable_sync_ep1282.mp4",
+  "clip_range": [
+   0,
+   41
+  ],
+  "info": {
+   "top_image": {
+    "lag": -1,
+    "corr": 0.47
+   },
+   "wrist225_image": {
+    "lag": 5,
+    "corr": 0.36
+   },
+   "wrist45_image": {
+    "lag": -1,
+    "corr": 0.54
+   },
+   "image": {
+    "lag": -1,
+    "corr": 0.54
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "cable_sync_ep1472",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "sync",
+  "episode": 1472,
+  "img": "img/cable_sync_ep1472.jpg",
+  "clip": "clip/cable_sync_ep1472.mp4",
+  "clip_range": [
+   0,
+   31
+  ],
+  "info": {
+   "top_image": {
+    "lag": 5,
+    "corr": 0.37
+   },
+   "wrist225_image": {
+    "lag": 0,
+    "corr": 0.42
+   },
+   "wrist45_image": {
+    "lag": 0,
+    "corr": 0.41
+   },
+   "image": {
+    "lag": 0,
+    "corr": 0.43
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "cable_sync_ep1474",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "sync",
+  "episode": 1474,
+  "img": "img/cable_sync_ep1474.jpg",
+  "clip": "clip/cable_sync_ep1474.mp4",
+  "clip_range": [
+   0,
+   38
+  ],
+  "info": {
+   "top_image": {
+    "lag": 5,
+    "corr": 0.39
+   },
+   "wrist225_image": {
+    "lag": 0,
+    "corr": 0.38
+   },
+   "wrist45_image": {
+    "lag": 0,
+    "corr": 0.34
+   },
+   "image": {
+    "lag": 5,
+    "corr": 0.4
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ },
+ {
+  "id": "cable_sync_ep1584",
+  "dataset": "lerobot__berkeley_cable_routing",
+  "op": "sync",
+  "episode": 1584,
+  "img": "img/cable_sync_ep1584.jpg",
+  "clip": "clip/cable_sync_ep1584.mp4",
+  "clip_range": [
+   0,
+   34
+  ],
+  "info": {
+   "top_image": {
+    "lag": 3,
+    "corr": 0.34
+   },
+   "wrist225_image": {
+    "lag": 0,
+    "corr": 0.26
+   },
+   "wrist45_image": {
+    "lag": 0,
+    "corr": 0.31
+   },
+   "image": {
+    "lag": 3,
+    "corr": 0.44
+   }
+  },
+  "segments": [],
+  "question": "算子说：该相机画面与机械臂运动有时间错位（相关性峰值不在数据集典型滞后上）。从帧序列能看出画面运动明显超前/滞后于机械臂 → 真问题；看不出 → 不确定（别硬判）。"
+ }
+]

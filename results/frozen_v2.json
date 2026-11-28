@@ -1,0 +1,64 @@
+{
+ "frozen_at": "2026-11-26T22:01:11",
+ "version": "v2",
+ "note": "Thresholds frozen before evaluating the held-out dataset lerobot/utaustin_mutex. Do not tune on it.",
+ "cfg": {
+  "timing.jitter_frac": 0.25,
+  "timing.gap_frac": 1.5,
+  "static.motion_thr": 0.05,
+  "static.min_s": 1.0,
+  "static.flag_edge_s": 1.0,
+  "static.flag_mid_s": 2.0,
+  "spike.k": 3.0,
+  "spike.iso": 0.5,
+  "gripper.lo": 0.3,
+  "gripper.hi": 0.7,
+  "gripper.window_s": 1.0,
+  "gripper.max_toggles": 3,
+  "consist.max_lag_s": 0.5,
+  "consist.z": 4.0,
+  "consist.min_gain": 0.1,
+  "consist.min_shift": 2,
+  "consist.min_rows_s": 2.0,
+  "state.euler_dims": null,
+  "state.euler_seq": "xyz",
+  "sync.max_lag": 5,
+  "sync.min_corr": 0.3,
+  "sync.flag_lag": 2,
+  "sync.margin": 0.1,
+  "sync.z": 2.0,
+  "sync.hp_s": 0.5,
+  "sync.min_s": 3.0,
+  "image.blur_ratio": 0.25,
+  "image.blur_cam_ratio": 0.2,
+  "image.expo_ratio": 0.4,
+  "image.bad_frac": 0.2,
+  "image.dark": 20.0,
+  "image.bright": 235.0,
+  "image.sat_frac": 0.25,
+  "image.freeze_diff": 0.3,
+  "image.freeze_s": 0.5,
+  "dup.nn_ratio": 0.2,
+  "dup.len_tol": 0.05
+ },
+ "presets": {
+  "droid": {
+   "state.euler_dims": [
+    3,
+    4,
+    5
+   ],
+   "state.euler_seq": "xyz"
+  }
+ },
+ "source_sha256": {
+  "src/dataqc/__init__.py": "c5b2b749b42a0898",
+  "src/dataqc/audit.py": "dd81fda987fc1e5f",
+  "src/dataqc/bench.py": "d3635ed07ac2a5d5",
+  "src/dataqc/dataset.py": "5987cc6f2824a1d0",
+  "src/dataqc/features.py": "408c5082411795c9",
+  "src/dataqc/inject.py": "3e69823cfe6b7d34",
+  "src/dataqc/ops.py": "650bf9512f7e5aee",
+  "src/dataqc/scan.py": "10c4c0714f704bd6"
+ }
+}

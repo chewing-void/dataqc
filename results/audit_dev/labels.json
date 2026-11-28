@@ -1,0 +1,224 @@
+{
+ "droid_static_ep17": {
+  "v": "tp"
+ },
+ "droid_static_ep20": {
+  "v": "tp"
+ },
+ "droid_static_ep27": {
+  "v": "tp"
+ },
+ "droid_static_ep30": {
+  "v": "tp"
+ },
+ "droid_static_ep31": {
+  "v": "tp"
+ },
+ "droid_static_ep39": {
+  "v": "tp"
+ },
+ "droid_static_ep44": {
+  "v": "tp"
+ },
+ "droid_static_ep45": {
+  "v": "tp"
+ },
+ "droid_static_ep52": {
+  "v": "tp"
+ },
+ "droid_static_ep64": {
+  "v": "tp"
+ },
+ "droid_static_ep65": {
+  "v": "tp"
+ },
+ "droid_static_ep67": {
+  "v": "tp"
+ },
+ "droid_static_ep74": {
+  "v": "tp"
+ },
+ "droid_static_ep81": {
+  "v": "tp"
+ },
+ "droid_static_ep82": {
+  "v": "tp"
+ },
+ "droid_static_ep84": {
+  "v": "tp"
+ },
+ "droid_static_ep88": {
+  "v": "tp"
+ },
+ "droid_static_ep93": {
+  "v": "tp"
+ },
+ "droid_static_ep11": {
+  "v": "tp"
+ },
+ "droid_static_ep99": {
+  "v": "tp"
+ },
+ "droid_spike_ep2": {
+  "v": "fp"
+ },
+ "droid_spike_ep10": {
+  "v": "fp"
+ },
+ "droid_spike_ep15": {
+  "v": "fp"
+ },
+ "droid_spike_ep18": {
+  "v": "fp"
+ },
+ "droid_spike_ep32": {
+  "v": "fp"
+ },
+ "droid_spike_ep52": {
+  "v": "fp"
+ },
+ "droid_spike_ep57": {
+  "v": "fp"
+ },
+ "droid_spike_ep62": {
+  "v": "fp"
+ },
+ "droid_spike_ep64": {
+  "v": "fp"
+ },
+ "droid_spike_ep69": {
+  "v": "fp"
+ },
+ "droid_spike_ep90": {
+  "v": "fp"
+ },
+ "droid_spike_ep92": {
+  "v": "fp"
+ },
+ "droid_gripper_ep10": {
+  "v": "tp"
+ },
+ "droid_gripper_ep58": {
+  "v": "tp"
+ },
+ "droid_consistency_ep15": {
+  "v": "fp"
+ },
+ "droid_consistency_ep54": {
+  "v": "fp"
+ },
+ "droid_consistency_ep61": {
+  "v": "unsure"
+ },
+ "droid_sync_ep54": {
+  "v": "unsure"
+ },
+ "droid_sync_ep55": {
+  "v": "unsure"
+ },
+ "droid_sync_ep85": {
+  "v": "unsure"
+ },
+ "droid_image_ep10": {
+  "v": "tp"
+ },
+ "droid_image_ep13": {
+  "v": "tp"
+ },
+ "droid_image_ep20": {
+  "v": "tp"
+ },
+ "droid_image_ep24": {
+  "v": "tp"
+ },
+ "droid_image_ep50": {
+  "v": "fp"
+ },
+ "droid_image_ep53": {
+  "v": "tp"
+ },
+ "droid_image_ep56": {
+  "v": "fp"
+ },
+ "droid_image_ep57": {
+  "v": "tp"
+ },
+ "droid_image_ep65": {
+  "v": "fp"
+ },
+ "droid_image_ep88": {
+  "v": "tp"
+ },
+ "cable_consistency_ep37": {
+  "v": "unsure"
+ },
+ "cable_consistency_ep72": {
+  "v": "fp"
+ },
+ "cable_consistency_ep165": {
+  "v": "fp"
+ },
+ "cable_consistency_ep269": {
+  "v": "fp"
+ },
+ "cable_consistency_ep333": {
+  "v": "unsure"
+ },
+ "cable_consistency_ep418": {
+  "v": "fp"
+ },
+ "cable_consistency_ep624": {
+  "v": "fp"
+ },
+ "cable_consistency_ep699": {
+  "v": "fp"
+ },
+ "cable_consistency_ep885": {
+  "v": "fp"
+ },
+ "cable_consistency_ep1175": {
+  "v": "fp"
+ },
+ "cable_consistency_ep1435": {
+  "v": "fp"
+ },
+ "cable_consistency_ep1488": {
+  "v": "fp"
+ },
+ "cable_sync_ep85": {
+  "v": "fp"
+ },
+ "cable_sync_ep106": {
+  "v": "fp"
+ },
+ "cable_sync_ep648": {
+  "v": "fp"
+ },
+ "cable_sync_ep683": {
+  "v": "fp"
+ },
+ "cable_sync_ep831": {
+  "v": "fp"
+ },
+ "cable_sync_ep1129": {
+  "v": "fp"
+ },
+ "cable_sync_ep1165": {
+  "v": "fp"
+ },
+ "cable_sync_ep1234": {
+  "v": "fp"
+ },
+ "cable_sync_ep1282": {
+  "v": "unsure"
+ },
+ "cable_sync_ep1472": {
+  "v": "unsure"
+ },
+ "cable_sync_ep1474": {
+  "v": "unsure"
+ },
+ "cable_sync_ep1584": {
+  "v": "unsure"
+ }
+}

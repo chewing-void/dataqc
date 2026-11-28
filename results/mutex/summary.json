@@ -1,0 +1,53 @@
+{
+  "dataset": "data/lerobot__utaustin_mutex",
+  "version": "v3.0",
+  "fps": 20.0,
+  "episodes": 1500,
+  "cameras": [
+    "observation.images.image",
+    "observation.images.wrist_image"
+  ],
+  "consistency_lag": 3,
+  "consistency_r2": {
+    "-10": 0.339,
+    "-9": 0.36,
+    "-8": 0.383,
+    "-7": 0.408,
+    "-6": 0.435,
+    "-5": 0.463,
+    "-4": 0.493,
+    "-3": 0.523,
+    "-2": 0.554,
+    "-1": 0.584,
+    "0": 0.612,
+    "1": 0.64,
+    "2": 0.66,
+    "3": 0.667,
+    "4": 0.659,
+    "5": 0.641,
+    "6": 0.616,
+    "7": 0.586,
+    "8": 0.553,
+    "9": 0.52,
+    "10": 0.486
+  },
+  "sync_lag": {
+    "observation.images.wrist_image": 0,
+    "observation.images.image": -2
+  },
+  "flag_counts": {
+    "timing": 0,
+    "static": 10,
+    "spike": 14,
+    "gripper": 8,
+    "consistency": 3,
+    "sync": 6,
+    "image": 284,
+    "duplicate": 0
+  },
+  "clean_episodes": 1180,
+  "duplicate_pairs": [],
+  "duplicate_dist_threshold": 0.0114,
+  "stray_data_files": 0,
+  "gripper": true
+}

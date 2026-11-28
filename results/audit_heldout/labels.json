@@ -1,0 +1,186 @@
+{
+ "mutex_static_ep152": {
+  "v": "tp"
+ },
+ "mutex_static_ep195": {
+  "v": "tp"
+ },
+ "mutex_static_ep225": {
+  "v": "tp"
+ },
+ "mutex_static_ep294": {
+  "v": "tp"
+ },
+ "mutex_static_ep556": {
+  "v": "tp"
+ },
+ "mutex_static_ep782": {
+  "v": "tp"
+ },
+ "mutex_static_ep800": {
+  "v": "tp"
+ },
+ "mutex_static_ep810": {
+  "v": "tp"
+ },
+ "mutex_static_ep856": {
+  "v": "tp"
+ },
+ "mutex_static_ep1156": {
+  "v": "tp"
+ },
+ "mutex_spike_ep195": {
+  "v": "fp"
+ },
+ "mutex_spike_ep264": {
+  "v": "fp"
+ },
+ "mutex_spike_ep287": {
+  "note": "指令抖一下后碰到旁边物体",
+  "v": "tp"
+ },
+ "mutex_spike_ep472": {
+  "v": "fp"
+ },
+ "mutex_spike_ep858": {
+  "v": "fp"
+ },
+ "mutex_spike_ep972": {
+  "v": "tp"
+ },
+ "mutex_spike_ep975": {
+  "v": "fp"
+ },
+ "mutex_spike_ep1007": {
+  "v": "tp"
+ },
+ "mutex_spike_ep1013": {
+  "v": "fp"
+ },
+ "mutex_spike_ep1131": {
+  "v": "fp"
+ },
+ "mutex_spike_ep1167": {
+  "v": "fp"
+ },
+ "mutex_spike_ep1255": {
+  "v": "tp"
+ },
+ "mutex_spike_ep1262": {
+  "v": "fp"
+ },
+ "mutex_spike_ep1418": {
+  "v": "fp"
+ },
+ "mutex_gripper_ep33": {
+  "v": "fp"
+ },
+ "mutex_gripper_ep203": {
+  "v": "fp"
+ },
+ "mutex_gripper_ep743": {
+  "v": "tp"
+ },
+ "mutex_gripper_ep827": {
+  "v": "fp"
+ },
+ "mutex_gripper_ep880": {
+  "v": "fp"
+ },
+ "mutex_gripper_ep970": {
+  "v": "fp"
+ },
+ "mutex_gripper_ep1398": {
+  "v": "fp"
+ },
+ "mutex_gripper_ep1419": {
+  "v": "fp"
+ },
+ "mutex_consistency_ep370": {
+  "v": "unsure"
+ },
+ "mutex_consistency_ep1071": {
+  "v": "unsure"
+ },
+ "mutex_consistency_ep1300": {
+  "v": "unsure"
+ },
+ "mutex_sync_ep538": {
+  "v": "unsure"
+ },
+ "mutex_sync_ep681": {
+  "v": "tp"
+ },
+ "mutex_sync_ep691": {
+  "v": "unsure"
+ },
+ "mutex_sync_ep722": {
+  "v": "fp"
+ },
+ "mutex_sync_ep1376": {
+  "v": "unsure"
+ },
+ "mutex_sync_ep1378": {
+  "v": "unsure"
+ },
+ "mutex_image_ep9": {
+  "v": "fp"
+ },
+ "mutex_image_ep46": {
+  "v": "tp"
+ },
+ "mutex_image_ep94": {
+  "v": "tp"
+ },
+ "mutex_image_ep217": {
+  "v": "tp"
+ },
+ "mutex_image_ep343": {
+  "v": "tp"
+ },
+ "mutex_image_ep377": {
+  "v": "tp"
+ },
+ "mutex_image_ep712": {
+  "v": "tp"
+ },
+ "mutex_image_ep751": {
+  "v": "fp"
+ },
+ "mutex_image_ep823": {
+  "v": "tp"
+ },
+ "mutex_image_ep855": {
+  "v": "tp"
+ },
+ "mutex_image_ep887": {
+  "v": "tp"
+ },
+ "mutex_image_ep888": {
+  "v": "tp"
+ },
+ "mutex_image_ep912": {
+  "v": "fp"
+ },
+ "mutex_image_ep913": {
+  "v": "tp"
+ },
+ "mutex_image_ep1034": {
+  "v": "tp"
+ },
+ "mutex_image_ep1147": {
+  "v": "tp"
+ },
+ "mutex_image_ep1160": {
+  "v": "tp"
+ },
+ "mutex_image_ep1347": {
+  "v": "tp"
+ },
+ "mutex_image_ep1406": {
+  "v": "tp"
+ },
+ "mutex_image_ep1449": {
+  "v": "tp"
+ }
+}

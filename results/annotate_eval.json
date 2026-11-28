@@ -1,0 +1,110 @@
+{
+ "droid_100": {
+  "success": {
+   "n_success": 81,
+   "n_failure": 19,
+   "features": {
+    "qc_flags": {
+     "auc_failure_higher": 0.436,
+     "ci95": [
+      0.333,
+      0.549
+     ],
+     "mean_failure": 0.263,
+     "mean_success": 0.395
+    },
+    "n_grasps": {
+     "auc_failure_higher": 0.342,
+     "ci95": [
+      0.23,
+      0.467
+     ],
+     "mean_failure": 0.895,
+     "mean_success": 1.79
+    },
+    "n_unexecuted_gripper_cmds": {
+     "auc_failure_higher": 0.498,
+     "ci95": [
+      0.432,
+      0.582
+     ],
+     "mean_failure": 0.158,
+     "mean_success": 0.148
+    },
+    "duration_s": {
+     "auc_failure_higher": 0.26,
+     "ci95": [
+      0.138,
+      0.396
+     ],
+     "mean_failure": 12.589,
+     "mean_success": 23.559
+    },
+    "ends_closed": {
+     "auc_failure_higher": 0.587,
+     "ci95": [
+      0.502,
+      0.686
+     ],
+     "mean_failure": 0.211,
+     "mean_success": 0.037
+    },
+    "idle_fraction": {
+     "auc_failure_higher": 0.489,
+     "ci95": [
+      0.383,
+      0.605
+     ],
+     "mean_failure": 0.031,
+     "mean_success": 0.026
+    }
+   }
+  },
+  "gripper": {
+   "events": 317,
+   "grasps": 162,
+   "executed_frac": 0.953,
+   "response_lag_s_median": 0.067,
+   "grasps_per_episode": {
+    "0": 13,
+    "1": 64,
+    "2": 7,
+    "3": 7,
+    "4": 4,
+    "5": 1,
+    "6": 1,
+    "10": 1,
+    "12": 1,
+    "14": 1
+   },
+   "tasks_with_>=5_episodes": 1,
+   "episodes_whose_grasp_count_equals_task_mode": 0.667
+  }
+ },
+ "cable_routing": {
+  "completion": {
+   "n": 1647,
+   "median_abs_err_s": 0.0,
+   "p90_abs_err_s": 0.0,
+   "baseline_last_frame_median_abs_err_s": 0.1,
+   "baseline_last_frame_p90_abs_err_s": 0.1,
+   "frac_better_than_baseline": 0.972,
+   "frac_equal_to_baseline": 0.026
+  }
+ },
+ "utaustin_mutex": {
+  "gripper": {
+   "events": 3994,
+   "grasps": 1997,
+   "executed_frac": 0.959,
+   "response_lag_s_median": 0.45,
+   "grasps_per_episode": {
+    "1": 1010,
+    "2": 483,
+    "3": 7
+   },
+   "tasks_with_>=5_episodes": 50,
+   "episodes_whose_grasp_count_equals_task_mode": 0.989
+  }
+ }
+}

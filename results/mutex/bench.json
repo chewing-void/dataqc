@@ -1,0 +1,530 @@
+{
+ "dataset": "data/lerobot__utaustin_mutex",
+ "episodes": 1500,
+ "seed": 0,
+ "n_per_cell": 40,
+ "image_cam": "observation.images.wrist_image",
+ "cfg": {
+  "timing.jitter_frac": 0.25,
+  "timing.gap_frac": 1.5,
+  "static.motion_thr": 0.05,
+  "static.min_s": 1.0,
+  "static.flag_edge_s": 1.0,
+  "static.flag_mid_s": 2.0,
+  "spike.k": 3.0,
+  "spike.iso": 0.5,
+  "gripper.lo": 0.3,
+  "gripper.hi": 0.7,
+  "gripper.window_s": 1.0,
+  "gripper.max_toggles": 3,
+  "consist.max_lag_s": 0.5,
+  "consist.z": 4.0,
+  "consist.min_gain": 0.1,
+  "consist.min_shift": 2,
+  "consist.min_rows_s": 2.0,
+  "state.euler_dims": null,
+  "state.euler_seq": "xyz",
+  "sync.max_lag": 5,
+  "sync.min_corr": 0.3,
+  "sync.flag_lag": 2,
+  "sync.margin": 0.1,
+  "sync.z": 2.0,
+  "sync.hp_s": 0.5,
+  "sync.min_s": 3.0,
+  "image.blur_ratio": 0.25,
+  "image.blur_cam_ratio": 0.2,
+  "image.expo_ratio": 0.4,
+  "image.bad_frac": 0.2,
+  "image.dark": 20.0,
+  "image.bright": 235.0,
+  "image.sat_frac": 0.25,
+  "image.freeze_diff": 0.3,
+  "image.freeze_s": 0.5,
+  "dup.nn_ratio": 0.2,
+  "dup.len_tol": 0.05
+ },
+ "base_flag_rate": {
+  "timing": 0.0,
+  "static": 0.007,
+  "spike": 0.009,
+  "gripper": 0.005,
+  "consistency": 0.002,
+  "sync": 0.004,
+  "image": 0.189,
+  "duplicate": 0.0
+ },
+ "results": [
+  {
+   "injector": "drop_frames",
+   "target": "timing",
+   "strength": 1,
+   "n": 40,
+   "above_threshold": null,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "drop_frames",
+   "target": "timing",
+   "strength": 3,
+   "n": 40,
+   "above_threshold": null,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "drop_frames",
+   "target": "timing",
+   "strength": 10,
+   "n": 40,
+   "above_threshold": null,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.075,
+   "crosstalk_ops": {
+    "sync": 3
+   }
+  },
+  {
+   "injector": "ts_jitter",
+   "target": "timing",
+   "strength": 0.1,
+   "n": 40,
+   "above_threshold": false,
+   "recall": 0.0,
+   "recall_ci95": [
+    0.0,
+    0.088
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "ts_jitter",
+   "target": "timing",
+   "strength": 0.3,
+   "n": 40,
+   "above_threshold": true,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "ts_jitter",
+   "target": "timing",
+   "strength": 0.6,
+   "n": 40,
+   "above_threshold": true,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "idle",
+   "target": "static",
+   "strength": 1.0,
+   "n": 40,
+   "above_threshold": false,
+   "recall": 0.0,
+   "recall_ci95": [
+    0.0,
+    0.088
+   ],
+   "crosstalk": 0.05,
+   "crosstalk_ops": {
+    "image": 1,
+    "sync": 1
+   }
+  },
+  {
+   "injector": "idle",
+   "target": "static",
+   "strength": 2.0,
+   "n": 40,
+   "above_threshold": true,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.05,
+   "crosstalk_ops": {
+    "image": 2
+   }
+  },
+  {
+   "injector": "idle",
+   "target": "static",
+   "strength": 4.0,
+   "n": 40,
+   "above_threshold": true,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.1,
+   "crosstalk_ops": {
+    "image": 4
+   }
+  },
+  {
+   "injector": "action_spike",
+   "target": "spike",
+   "strength": 2.0,
+   "n": 40,
+   "above_threshold": false,
+   "recall": 0.0,
+   "recall_ci95": [
+    0.0,
+    0.088
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "action_spike",
+   "target": "spike",
+   "strength": 4.0,
+   "n": 40,
+   "above_threshold": true,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "action_spike",
+   "target": "spike",
+   "strength": 8.0,
+   "n": 40,
+   "above_threshold": true,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "gripper_chatter",
+   "target": "gripper",
+   "strength": 2,
+   "n": 40,
+   "above_threshold": false,
+   "recall": 0.35,
+   "recall_ci95": [
+    0.221,
+    0.505
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "gripper_chatter",
+   "target": "gripper",
+   "strength": 4,
+   "n": 40,
+   "above_threshold": true,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "gripper_chatter",
+   "target": "gripper",
+   "strength": 6,
+   "n": 40,
+   "above_threshold": true,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "action_shift",
+   "target": "consistency",
+   "strength": 1,
+   "n": 40,
+   "above_threshold": null,
+   "recall": 0.025,
+   "recall_ci95": [
+    0.004,
+    0.129
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "action_shift",
+   "target": "consistency",
+   "strength": 2,
+   "n": 40,
+   "above_threshold": null,
+   "recall": 0.075,
+   "recall_ci95": [
+    0.026,
+    0.199
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "action_shift",
+   "target": "consistency",
+   "strength": 4,
+   "n": 40,
+   "above_threshold": null,
+   "recall": 0.675,
+   "recall_ci95": [
+    0.52,
+    0.799
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "video_offset",
+   "target": "sync",
+   "strength": 1,
+   "n": 40,
+   "above_threshold": false,
+   "recall": 0.0,
+   "recall_ci95": [
+    0.0,
+    0.088
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "video_offset",
+   "target": "sync",
+   "strength": 2,
+   "n": 40,
+   "above_threshold": true,
+   "recall": 0.025,
+   "recall_ci95": [
+    0.004,
+    0.129
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "video_offset",
+   "target": "sync",
+   "strength": 4,
+   "n": 40,
+   "above_threshold": true,
+   "recall": 0.15,
+   "recall_ci95": [
+    0.071,
+    0.291
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "blur",
+   "target": "image",
+   "strength": 1.0,
+   "n": 40,
+   "above_threshold": null,
+   "recall": 0.7,
+   "recall_ci95": [
+    0.546,
+    0.819
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "blur",
+   "target": "image",
+   "strength": 2.0,
+   "n": 40,
+   "above_threshold": null,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "blur",
+   "target": "image",
+   "strength": 4.0,
+   "n": 40,
+   "above_threshold": null,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "exposure",
+   "target": "image",
+   "strength": 0.5,
+   "n": 40,
+   "above_threshold": null,
+   "recall": 0.0,
+   "recall_ci95": [
+    0.0,
+    0.088
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "exposure",
+   "target": "image",
+   "strength": 0.25,
+   "n": 40,
+   "above_threshold": null,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "exposure",
+   "target": "image",
+   "strength": 0.1,
+   "n": 40,
+   "above_threshold": null,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "freeze",
+   "target": "image",
+   "strength": 0.3,
+   "n": 40,
+   "above_threshold": false,
+   "recall": 0.0,
+   "recall_ci95": [
+    0.0,
+    0.088
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "freeze",
+   "target": "image",
+   "strength": 0.6,
+   "n": 40,
+   "above_threshold": true,
+   "recall": 0.975,
+   "recall_ci95": [
+    0.871,
+    0.996
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "freeze",
+   "target": "image",
+   "strength": 1.2,
+   "n": 40,
+   "above_threshold": true,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "duplicate",
+   "target": "duplicate",
+   "strength": 0.01,
+   "n": 40,
+   "above_threshold": null,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "duplicate",
+   "target": "duplicate",
+   "strength": 0.1,
+   "n": 40,
+   "above_threshold": null,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  },
+  {
+   "injector": "duplicate",
+   "target": "duplicate",
+   "strength": 0.5,
+   "n": 40,
+   "above_threshold": null,
+   "recall": 1.0,
+   "recall_ci95": [
+    0.912,
+    1.0
+   ],
+   "crosstalk": 0.0,
+   "crosstalk_ops": {}
+  }
+ ],
+ "seconds": 33.9
+}
